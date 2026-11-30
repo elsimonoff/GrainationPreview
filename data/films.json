@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-27T02:56:34.241Z",
+  "updatedAt": "2026-11-30T01:59:09.549Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 48,
+  "inStockCount": 47,
   "films": [
     {
       "id": 34908,
@@ -543,33 +543,6 @@
       },
       "summary": "Kentmere Pan 400 for 35mm cameras, rated ISO 400, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 400\n\nPack: single roll, 36 exposures\n\nProcess: B&W",
       "descriptionHtml": "<p>Kentmere Pan 400 is an ISO 400 black & white film for 35mm cameras. This listing is a single 36-exposure roll. It is developed in normal black & white chemistry.</p>\n<p>It is the everyday black & white roll — dependable rather than exotic, and priced that way.</p>\n<p>Kentmere Pan 400 is a high-speed, fine-grained black and white negative film, making it an excellent choice for a variety of photographic applications. With an ISO of 400, it offers great versatility in different lighting conditions, from bright outdoor environments to controlled studio settings. This film provides sharp images with a broad tonal range, making it suitable for everything from portraits and landscapes to action photography and everyday snapshots. Its fine grain ensures detailed and crisp images, while its wide exposure latitude offers forgiveness for exposure variations.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Pack:</strong> single roll, 36 exposures</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>"
-    },
-    {
-      "id": 39275,
-      "slug": "kodak-ultramax-400-color-film-35mm-36-exposures-3-pack",
-      "name": "Kodak Eastman UltraMax 400",
-      "fullName": "Kodak Eastman UltraMax 400 Color Negative Film (35mm Roll Film, 36 Exposures, 3-Pack)",
-      "brand": "Kodak",
-      "iso": "400",
-      "type": "Color Negative",
-      "process": null,
-      "format": null,
-      "exposures": 36,
-      "rolls": 3,
-      "price": 47.99,
-      "regularPrice": 47.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/kodak-ultramax-400-color-film-35mm-36-exposures-3-pack/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2026/09/kodak-ultramax-400-3-pack-35mm-36-exposures.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2026/09/kodak-ultramax-400-3-pack-35mm-36-exposures-200x200.webp",
-        "alt": "Kodak UltraMax 400 35mm color negative film, 3-pack of 36-exposure rolls box front"
-      },
-      "summary": "Key Features\n\nDaylight-Balanced Color Negative Film\n\nISO 400/27° in C-41 Process\n\nRich Saturation, Optimized Skin Tones\n\nFine Grain, Wide Exposure Latitude\n\nIdeal for Scanning and Enlarging\n\nEastman Kodak Packaging with Hang Tab",
-      "descriptionHtml": "<p><b>Kodak Eastman UltraMax 400</b> is a high-speed, daylight-balanced color negative film offering a wide exposure latitude for greater versatility as well as a fine grain structure with consistent and accurate colors. Optimized skin tone reproduction makes this film suitable for portraiture, while a vibrant overall color palette benefits general and outdoor photography. It has a nominal sensitivity of ISO 400/27° and is well-suited to both scanning and enlarging applications.</p>\n<p>This item is three 36-exposure rolls of 35mm film in Eastman Kodak branded packaging with a tab for hanging on a peg board.</p>"
     },
     {
       "id": 99609,
