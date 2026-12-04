@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T21:25:37.536Z",
+  "updatedAt": "2026-12-04T10:19:24.110Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 48,
+  "inStockCount": 51,
   "films": [
     {
       "id": 34908,
@@ -1056,6 +1056,87 @@
       },
       "summary": "Lomography Color Negative 400 for 35mm cameras, rated ISO 400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 400\n\nPack: 3 rolls, 36 exposures each\n\nProcess: C-41\n\nDX code: yes",
       "descriptionHtml": "<p>Lomography Color Negative 400 is an ISO 400 colour negative film for 35mm cameras. This listing is a pack of 3 rolls, 36 exposures each. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Discover the magic of Lomography Color Negative 35mm ISO 400 film, a pack of 3 delivering dazzling colors and stunning sharpness. This is your favorite color negative, come rain or shine, offering unbeatable versatility. With a medium light sensitivity of ISO 400, Lomo Color Negative ensures vibrant hues and fine grain. This pack of 3 films is your ticket to a world of creative possibilities.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Pack:</strong> 3 rolls, 36 exposures each</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>DX code:</strong> yes</li>\n</ul>"
+    },
+    {
+      "id": 107553,
+      "slug": "lomochrome-classicolor-35mm-film-iso-200",
+      "name": "Lomography LomoChrome Classicolor 200",
+      "fullName": "Lomography LomoChrome Classicolor 200 35mm Color Negative Film — 36 Exposures",
+      "brand": "Lomography",
+      "iso": "200",
+      "type": "Color Negative",
+      "process": null,
+      "format": "35mm",
+      "exposures": 36,
+      "rolls": 1,
+      "price": 14.99,
+      "regularPrice": 14.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/lomochrome-classicolor-35mm-film-iso-200/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2026/06/lomo-classicolor-200-35mm.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2026/06/lomo-classicolor-200-35mm-200x200.webp",
+        "alt": "Lomography LomoChrome Classicolor 200 35mm Color Negative Film — 36 Exposures"
+      },
+      "summary": "Lomography LomoChrome Classicolor 200 for 35mm cameras, rated ISO 200, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 200\n\nExposures: 36 per roll\n\nProcess: C-41",
+      "descriptionHtml": "<p>Lomography LomoChrome Classicolor 200 is an ISO 200 colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Colour rendition stays natural rather than shifted.</p>\n<p>Lomography LomoChrome Classicolor 35mm is a daylight-balanced ISO 200 color negative film designed to deliver natural color reproduction, warm skin tones, and rich detail. Inspired by the classic look of consumer color films, it produces clean, balanced images with a nostalgic analogue character. With 36 exposures per roll and standard C-41 processing, LomoChrome Classicolor is an excellent choice for portraits, travel photography, street photography, and everyday shooting. Its versatile ISO 200 speed performs best in bright daylight and well-lit conditions, producing sharp images with pleasing color rendition.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 200</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n</ul>"
+    },
+    {
+      "id": 15407,
+      "slug": "lomochrome-metropolis-xr-100-400-35mm-film",
+      "name": "Lomography LomoChrome Metropolis XR",
+      "fullName": "Lomography LomoChrome Metropolis XR 35mm Color Negative Film",
+      "brand": "Lomography",
+      "iso": "100, 200, 400",
+      "type": "Color Negative",
+      "process": null,
+      "format": "35mm",
+      "exposures": null,
+      "rolls": 1,
+      "price": 19.99,
+      "regularPrice": 19.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/lomochrome-metropolis-xr-100-400-35mm-film/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2024/04/lomo-metropolis-35mm.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2024/04/lomo-metropolis-35mm-200x200.webp",
+        "alt": "Lomography LomoChrome Metropolis XR 35mm Color Negative Film"
+      },
+      "summary": "Lomography LomoChrome Metropolis XR for 35mm cameras, rated ISO 100–400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 100–400\n\nProcess: C-41",
+      "descriptionHtml": "<p>Lomography LomoChrome Metropolis XR is an ISO 100–400 colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Lomography rate it across ISO 100–400 — pick a speed in that range and the colour and grain shift with it. It is a range, not a single nominal speed. It desaturates the palette and lifts contrast for a muted, metallic look.</p>\n<p>Enter the urban jungle with LomoChrome Metropolis XR 100-400, a 35mm film designed to capture the essence of city life with unmatched style and flexibility. This film stands out with its unique color palette that desaturates colors, enhances contrasts, and injects your shots with a gritty, metropolitan vibe. LomoChrome Metropolis is perfect for photographers who dare to see the world differently, offering muted tones that reflect the complexity and beauty of urban landscapes. Rediscover city photography and give your images a cinematic, dystopian look that’s as unpredictable as city life itself.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 100–400</li>\n<li><strong>Process:</strong> C-41</li>\n</ul>"
+    },
+    {
+      "id": 15369,
+      "slug": "lomochrome-purple-petillant-iso-100-400-35-mm-film",
+      "name": "Lomography LomoChrome Purple Pétillant",
+      "fullName": "Lomography LomoChrome Purple Pétillant 35mm Color Negative Film",
+      "brand": "Lomography",
+      "iso": "100, 200, 400",
+      "type": "Color Negative",
+      "process": null,
+      "format": "35mm",
+      "exposures": null,
+      "rolls": 1,
+      "price": 18.99,
+      "regularPrice": 18.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/lomochrome-purple-petillant-iso-100-400-35-mm-film/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2024/04/lomochrome-purple-35mm-1.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2024/04/lomochrome-purple-35mm-1-200x200.webp",
+        "alt": "Lomography LomoChrome Purple Pétillant 35mm colour negative film — box front"
+      },
+      "summary": "Lomography LomoChrome Purple Pétillant for 35mm cameras, rated ISO 100–400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 100–400\n\nProcess: C-41",
+      "descriptionHtml": "<p>Lomography LomoChrome Purple Pétillant is an ISO 100–400 colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Lomography rate it across ISO 100–400 — pick a speed in that range and the colour and grain shift with it. It is a range, not a single nominal speed. It shifts greens toward purple and blues toward emerald.</p>\n<p>Transform your world into a vibrant spectacle with LomoChrome Purple Pétillant XR 100-400, a 35mm film that reimagines every scene in dazzling shades of purple. This extraordinary film adjusts the color spectrum to turn greens into deep purples and yellows into pink hues, offering photographers a unique palette to express their creativity. With an adaptable ISO range of 100 to 400, it’s suited for various lighting conditions, ensuring that every shot is imbued with a magical, ethereal quality. Whether capturing landscapes, urban environments, or portraits, the LomoChrome Purple Pétillant invites you to view the world through a different lens, making it an ideal choice for artists and experimenters alike who wish to add a touch of the extraordinary to their photographic work.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 100–400</li>\n<li><strong>Process:</strong> C-41</li>\n</ul>"
     },
     {
       "id": 15410,

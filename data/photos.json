@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:47:05.367Z",
+ "generatedAt": "2026-12-04T10:20:05.149Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-11-30T11:57:07.491Z",
@@ -366,7 +366,7 @@
    "photos": []
   },
   "Foma Fomapan 200 Creative": {
-   "fetchedAt": "2026-11-27T02:56:35.963Z",
+   "fetchedAt": "2026-12-04T10:19:25.880Z",
    "source": {
     "kind": "search",
     "query": "\"Foma Fomapan 200 Creative\""
@@ -374,7 +374,7 @@
    "photos": []
   },
   "Foma Fomapan 400 Action": {
-   "fetchedAt": "2026-11-27T02:56:38.975Z",
+   "fetchedAt": "2026-12-04T10:19:29.021Z",
    "source": {
     "kind": "search",
     "query": "\"Foma Fomapan 400 Action\""
@@ -382,7 +382,7 @@
    "photos": []
   },
   "Foma Ortho 400": {
-   "fetchedAt": "2026-11-27T02:56:40.556Z",
+   "fetchedAt": "2026-12-04T10:19:30.489Z",
    "source": {
     "kind": "search",
     "query": "\"Foma Ortho 400\""
@@ -678,7 +678,7 @@
    ]
   },
   "Ilford HP5 Plus 400": {
-   "fetchedAt": "2026-11-26T20:23:07.653Z",
+   "fetchedAt": "2026-12-04T10:19:33.637Z",
    "source": {
     "kind": "search",
     "query": "\"Ilford HP5 Plus 400\""
@@ -2811,6 +2811,30 @@
     }
    ]
   },
+  "Lomography LomoChrome Classicolor 200": {
+   "fetchedAt": "2026-12-04T10:19:34.955Z",
+   "source": {
+    "kind": "search",
+    "query": "\"Lomography LomoChrome Classicolor 200\""
+   },
+   "photos": []
+  },
+  "Lomography LomoChrome Metropolis XR": {
+   "fetchedAt": "2026-12-04T10:19:36.451Z",
+   "source": {
+    "kind": "search",
+    "query": "\"Lomography LomoChrome Metropolis XR\""
+   },
+   "photos": []
+  },
+  "Lomography LomoChrome Purple Pétillant": {
+   "fetchedAt": "2026-12-04T10:19:37.949Z",
+   "source": {
+    "kind": "search",
+    "query": "\"Lomography LomoChrome Purple Pétillant\""
+   },
+   "photos": []
+  },
   "Lomography MonoChrome Duet": {
    "fetchedAt": "2026-11-30T12:03:01.110Z",
    "source": {
@@ -2896,7 +2920,7 @@
    ]
   },
   "Lucky C200": {
-   "fetchedAt": "2026-11-27T02:56:42.014Z",
+   "fetchedAt": "2026-12-04T10:20:00.652Z",
    "source": {
     "kind": "search",
     "query": "\"Lucky C200\""
@@ -2904,7 +2928,7 @@
    "photos": []
   },
   "Lucky C400": {
-   "fetchedAt": "2026-11-27T02:56:43.547Z",
+   "fetchedAt": "2026-12-04T10:20:02.036Z",
    "source": {
     "kind": "search",
     "query": "\"Lucky C400\""
@@ -3286,7 +3310,7 @@
    ]
   },
   "Rollei Superpan 200": {
-   "fetchedAt": "2026-11-27T02:56:46.604Z",
+   "fetchedAt": "2026-12-04T10:20:05.149Z",
    "source": {
     "kind": "search",
     "query": "\"Rollei Superpan 200\""
