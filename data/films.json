@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T20:40:26.647Z",
+  "updatedAt": "2026-12-10T05:47:35.303Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 50,
+  "inStockCount": 52,
   "films": [
     {
       "id": 34908,
@@ -599,6 +599,33 @@
       "descriptionHtml": "<p>Kodak Ektacolor Pro 160 is an ISO 160 daylight-balanced colour negative film for 35mm cameras. This listing is a single 36-exposure roll. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Ektacolor Pro 160 is a daylight-balanced ISO 160 color negative film designed for natural skin tones, soft and accurate colors, ultra-fine grain, and excellent detail. Its wide exposure latitude makes it a versatile choice for portraits, weddings, lifestyle, travel, street photography, and everyday shooting. Each roll contains 36 exposures of 35mm film and is processed using standard C-41 chemistry. Kodak also highlights the Ektacolor Pro family for its scanning performance, making it particularly suitable for hybrid film-to-digital workflows.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 160</li>\n<li><strong>Pack:</strong> single roll, 36 exposures</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>"
     },
     {
+      "id": 99880,
+      "slug": "kodak-ektacolor-pro-400-color-film-35mm-roll-36-exposures",
+      "name": "Kodak Ektacolor Pro 400",
+      "fullName": "Kodak Ektacolor Pro 400 35mm Color Negative Film — 36 Exposures",
+      "brand": "Kodak",
+      "iso": "400",
+      "type": "Color Negative",
+      "process": null,
+      "format": "35mm",
+      "exposures": 36,
+      "rolls": 1,
+      "price": 28.99,
+      "regularPrice": 28.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/kodak-ektacolor-pro-400-color-film-35mm-roll-36-exposures/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2026/09/kodak-ektacolor-pro-400-35mm-36-exposures.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2026/09/kodak-ektacolor-pro-400-35mm-36-exposures-200x200.webp",
+        "alt": "Kodak Ektacolor Pro 400 35mm Color Negative Film — 36 Exposures box front"
+      },
+      "summary": "Kodak Ektacolor Pro 400 for 35mm cameras, rated ISO 400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight",
+      "descriptionHtml": "<p>Kodak Ektacolor Pro 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Ektacolor Pro 400 Color Negative Film 35mm is a versatile ISO 400 color negative film designed for photographers who want rich color, fine grain, and reliable performance in a wide range of lighting conditions. With 36 exposures per roll, this film produces vibrant color saturation, balanced skin tones, and excellent detail, making it suitable for portraits, street photography, travel, and everyday shooting. Its ISO 400 speed offers flexibility for both outdoor and indoor use without sacrificing image quality. Kodak Ektacolor Pro 400 uses standard C-41 processing, making it easy to develop at most film labs. The combination of sharpness, dynamic range, and classic Kodak color makes it an excellent choice for both casual and professional film photographers.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>"
+    },
+    {
       "id": 101098,
       "slug": "kodak-ektacolor-pro-800-35mm-film-36-exposures",
       "name": "Kodak Ektacolor Pro 800",
@@ -678,6 +705,33 @@
       },
       "summary": "Kodak Ektapan P3200 for 35mm cameras, designed for push processing at EI 3200 and higher, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: EI 3200 (push film)\n\nExposures: 36 per roll\n\nProcess: B&W",
       "descriptionHtml": "<p>Kodak Ektapan P3200 is a high-speed panchromatic black and white negative film designed for challenging lighting conditions. Its advanced T-Grain emulsion delivers fine grain, excellent sharpness, and strong contrast, making it ideal for night photography, concerts, street photography, and fast-moving subjects.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> EI 3200 — a multi-speed film designed for push processing at EI 3200 and higher</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>"
+    },
+    {
+      "id": 9531,
+      "slug": "kodak-professional-ektar-100-color-negative-film-35mm-roll-film-36-exposures",
+      "name": "Kodak Ektar 100",
+      "fullName": "Kodak Ektar 100 35mm Color Negative Film — 36 Exposures",
+      "brand": "Kodak",
+      "iso": "100",
+      "type": "Color Negative",
+      "process": null,
+      "format": "35mm",
+      "exposures": 36,
+      "rolls": 1,
+      "price": 24.99,
+      "regularPrice": 24.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/kodak-professional-ektar-100-color-negative-film-35mm-roll-film-36-exposures/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2024/01/Kodak-Eastman-Professional-Ektar-100-Color-Negative-Film-35mm-Roll-Film-36-Exposures.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2024/01/Kodak-Eastman-Professional-Ektar-100-Color-Negative-Film-35mm-Roll-Film-36-Exposures-200x200.webp",
+        "alt": "Kodak Ektar 100 35mm colour negative film — box front"
+      },
+      "summary": "Kodak Ektar 100 for 35mm cameras, rated ISO 100, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 100\n\nExposures: 36 per roll\n\nProcess: C-41\n\nColour balance: Daylight",
+      "descriptionHtml": "<p>Kodak Ektar 100 is an ISO 100 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>The T-GRAIN emulsion keeps grain tight and scans cleanly. Grain is fine and detail holds up well when the negative is scanned or enlarged.</p>\n<p>Kodak Ektar 100 35mm Color Negative Film is a daylight-balanced ISO 100 film known for its exceptionally fine grain, vivid colors, and excellent sharpness. Its high level of detail and smooth grain structure make it especially well suited to scanning, enlargements, and high-quality prints. With rich color saturation and crisp detail, Ektar 100 is an excellent choice for landscapes, travel, nature, product photography, fashion, and other subjects where color and fine detail are important. Each roll contains 36 exposures and is processed using standard C-41 chemistry.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 100</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>"
     },
     {
       "id": 39298,
