@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:17:08.631Z",
+ "generatedAt": "2026-12-12T05:57:16.243Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-07T13:53:07.187Z",
@@ -2820,7 +2820,7 @@
    "photos": []
   },
   "Lomography LomoChrome Color ’92 Sun-kissed": {
-   "fetchedAt": "2026-12-04T19:45:55.554Z",
+   "fetchedAt": "2026-12-12T05:57:11.811Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography LomoChrome Color ’92 Sun-kissed\""
@@ -2940,6 +2940,22 @@
    "source": {
     "kind": "search",
     "query": "\"Lucky C400\""
+   },
+   "photos": []
+  },
+  "Rollei Infrared 400": {
+   "fetchedAt": "2026-12-12T05:57:15.473Z",
+   "source": {
+    "kind": "search",
+    "query": "\"Rollei Infrared 400\""
+   },
+   "photos": []
+  },
+  "Rollei Paul & Reinhold 640": {
+   "fetchedAt": "2026-12-12T05:57:16.242Z",
+   "source": {
+    "kind": "search",
+    "query": "\"Rollei Paul & Reinhold 640\""
    },
    "photos": []
   },

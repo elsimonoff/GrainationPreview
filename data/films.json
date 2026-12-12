@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T05:47:35.303Z",
+  "updatedAt": "2026-12-12T05:57:11.468Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 52,
+  "inStockCount": 54,
   "films": [
     {
       "id": 34908,
@@ -1272,6 +1272,60 @@
       },
       "summary": "Lucky C400 is an ISO 400 daylight-balanced colour negative film for 35mm (135) cameras. Develop using the C-41 process. One DX-coded roll with 36 exposures.",
       "descriptionHtml": "<p>Load Lucky C400 for colour photography with your 35mm (135) camera. Its ISO 400 speed offers more shutter-speed flexibility than ISO 200 film when the light changes. This daylight-balanced colour negative film uses standard C-41 processing.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm (135)</li>\n<li><strong>Film type:</strong> Colour negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n<li><strong>Processing:</strong> C-41</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Cartridge:</strong> DX-coded</li>\n<li><strong>Pack size:</strong> One roll</li>\n</ul>\n<p>For cameras that accept standard 35mm film cartridges. Set ISO manually if your camera does not read DX codes.</p>\n<p>Keep unexposed film cool and dry, away from heat and direct sunlight. Allow refrigerated film to reach room temperature before opening its sealed packaging.</p>"
+    },
+    {
+      "id": 36020,
+      "slug": "rollei-infrared-400-black-and-white-negative-film-35mm-roll-film-36-exposures-3",
+      "name": "Rollei Infrared 400",
+      "fullName": "Rollei Infrared 400 35mm Black & White Film — 36 Exposures",
+      "brand": "Rollei",
+      "iso": "400",
+      "type": "Black & White",
+      "process": null,
+      "format": "35mm",
+      "exposures": 36,
+      "rolls": 1,
+      "price": 18.99,
+      "regularPrice": 18.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/rollei-infrared-400-black-and-white-negative-film-35mm-roll-film-36-exposures-3/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2024/11/Rollei-Infrared-400-Black-and-White-Negative-Film-35mm-Roll-Film-36-Exposures--scaled.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2024/11/Rollei-Infrared-400-Black-and-White-Negative-Film-35mm-Roll-Film-36-Exposures--200x200.webp",
+        "alt": "Rollei Infrared 400 35mm black & white film — box front"
+      },
+      "summary": "Rollei Infrared 400 for 35mm cameras, rated ISO 400, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nProcess: B&W",
+      "descriptionHtml": "<p>Rollei Infrared 400 is an ISO 400 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>It reaches into the near infrared, so it needs an infrared filter to give you the effect you are after.</p>\n<p>The Rollei Infrared 400 Black and White Negative Film in 35mm format with 36 exposures is a high-speed ISO 400 film, perfect for photographers looking to explore the world of infrared black-and-white photography. This film offers extended sensitivity into the infrared spectrum, allowing for unique creative effects like glowing foliage and dramatic contrast when used with infrared filters. Ideal for landscapes, architecture, and experimental photography, Rollei Infrared 400 delivers fine grain, sharp detail, and a rich tonal range, even in challenging lighting conditions. Its high-speed performance ensures versatility, making it suitable for low-light scenarios and fast-moving subjects. The film captures stunning infrared effects, enhancing contrast and edge definition, offering photographers an opportunity to create otherworldly black-and-white images. Rollei Infrared 400 is easy to process using standard black-and-white chemistry, making it accessible to both home developers and professional labs. If you’re looking to add a creative twist to your black-and-white photography, this film is the perfect choice.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>"
+    },
+    {
+      "id": 36024,
+      "slug": "rollei-paul-reinhold-640-2-x-35mm-36-exp-special-edition",
+      "name": "Rollei Paul & Reinhold 640",
+      "fullName": "Rollei Paul & Reinhold 640 35mm Black & White Film — 2 Rolls, 36 Exposures Each, Special Edition",
+      "brand": "Rollei",
+      "iso": "640",
+      "type": "Black & White",
+      "process": null,
+      "format": "35mm",
+      "exposures": 36,
+      "rolls": 2,
+      "price": 33,
+      "regularPrice": 33,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/rollei-paul-reinhold-640-2-x-35mm-36-exp-special-edition/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2024/11/Rollei-Paul-Reinhold-640-2-x-135-36-exp.-Special-Edition-scaled.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2024/11/Rollei-Paul-Reinhold-640-2-x-135-36-exp.-Special-Edition-200x200.webp",
+        "alt": "Rollei Paul & Reinhold 640 35mm black & white film, pack of 2 — box front"
+      },
+      "summary": "Rollei Paul & Reinhold 640 for 35mm cameras, rated ISO 640, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 640\n\nPack: 2 rolls, 36 exposures each\n\nProcess: B&W\n\nEdition: Special Edition\n\nExposure latitude: EI 320–1600",
+      "descriptionHtml": "<p>Rollei Paul & Reinhold 640 is an ISO 640 black & white film for 35mm cameras. This listing is a pack of 2 rolls, 36 exposures each. It is developed in normal black & white chemistry.</p>\n<p>The Rollei Paul & Reinhold 640 Film is a special edition release, designed for photographers who seek high-quality, professional results. This pack includes two 35mm rolls, each with 36 exposures, delivering sharp contrasts, rich colors, and exceptional detail. Ideal for both indoor and outdoor shooting, this ISO 640 film performs excellently in various lighting conditions. With its special edition packaging, the Rollei Paul & Reinhold 640 Film is not only a functional choice for photography but also a collector’s item for enthusiasts of classic film.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 640</li>\n<li><strong>Pack:</strong> 2 rolls, 36 exposures each</li>\n<li><strong>Process:</strong> B&W</li>\n<li><strong>Edition:</strong> Special Edition</li>\n<li><strong>Exposure latitude:</strong> EI 320–1600</li>\n</ul>"
     },
     {
       "id": 36003,
