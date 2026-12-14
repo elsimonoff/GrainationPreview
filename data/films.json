@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T22:24:44.499Z",
+  "updatedAt": "2026-12-14T01:59:23.936Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 53,
+  "inStockCount": 52,
   "films": [
     {
       "id": 34908,
@@ -813,33 +813,6 @@
       },
       "summary": "Kodak Kodacolor 100 for 35mm cameras, rated ISO 100, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 100\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight",
       "descriptionHtml": "<p>Kodak Kodacolor 100 is an ISO 100 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Capture moments in vivid detail with Kodacolor 100 from Kodak , daylight-balanced color negative film with rich saturation and high sharpness. Its low nominal sensitivity of ISO 100/21° and wide exposure latitude allow shooting in brightly lit, high-contrast environments without sacrificing shadow detail. Featuring consistent color reproduction and a fine grain structure, Kodacolor 100 is an excellent choice for everyday photography.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 100</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>"
-    },
-    {
-      "id": 99600,
-      "slug": "kodak-kodacolor-200-35mm-film-36-exposures",
-      "name": "Kodak Kodacolor 200",
-      "fullName": "Kodak Kodacolor 200 35mm Color Negative Film — 36 Exposures",
-      "brand": "Kodak",
-      "iso": "200",
-      "type": "Color Negative",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 1,
-      "price": 14.99,
-      "regularPrice": 14.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/kodak-kodacolor-200-35mm-film-36-exposures/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2026/09/kodak-kodacolor-200-35mm-36-exposures.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2026/09/kodak-kodacolor-200-35mm-36-exposures-200x200.webp",
-        "alt": "Kodak Kodacolor 200 35mm Color Negative Film — 36 Exposures box front"
-      },
-      "summary": "Kodak Kodacolor 200 for 35mm cameras, rated ISO 200, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 200\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight",
-      "descriptionHtml": "<p>Kodak Kodacolor 200 is an ISO 200 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Kodacolor 200 35mm Color Negative Film is a reliable and easy-to-use ISO 200 film designed for photographers who want vibrant color, fine grain, and excellent sharpness. This 35mm film roll includes 36 exposures and performs especially well in daylight and bright indoor conditions. Kodacolor 200 delivers classic Kodak color reproduction with balanced skin tones, natural contrast, and wide exposure latitude. Its ISO 200 sensitivity makes it suitable for portraits, travel photography, landscapes, street photography, and everyday use. This Kodak 35mm color film is compatible with standard C-41 processing, making it convenient for both home developing and lab processing. Whether you are new to film photography or an experienced shooter, Kodak Kodacolor 200 offers dependable results with a timeless analog look.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 200</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>"
     },
     {
       "id": 8775,
