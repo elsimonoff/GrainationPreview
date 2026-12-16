@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T07:00:38.589Z",
+  "updatedAt": "2026-12-16T18:03:54.981Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 51,
+  "inStockCount": 54,
   "films": [
     {
       "id": 34908,
@@ -545,6 +545,33 @@
       "descriptionHtml": "<p>Kentmere Pan 400 is an ISO 400 black & white film for 35mm cameras. This listing is a single 36-exposure roll. It is developed in normal black & white chemistry.</p>\n<p>It is the everyday black & white roll — dependable rather than exotic, and priced that way.</p>\n<p>Kentmere Pan 400 is a high-speed, fine-grained black and white negative film, making it an excellent choice for a variety of photographic applications. With an ISO of 400, it offers great versatility in different lighting conditions, from bright outdoor environments to controlled studio settings. This film provides sharp images with a broad tonal range, making it suitable for everything from portraits and landscapes to action photography and everyday snapshots. Its fine grain ensures detailed and crisp images, while its wide exposure latitude offers forgiveness for exposure variations.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Pack:</strong> single roll, 36 exposures</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>"
     },
     {
+      "id": 39275,
+      "slug": "kodak-ultramax-400-color-film-35mm-36-exposures-3-pack",
+      "name": "Kodak Eastman UltraMax 400",
+      "fullName": "Kodak Eastman UltraMax 400 Color Negative Film — 35mm, 3 Pack, 36 Exposures Each",
+      "brand": "Kodak",
+      "iso": "400",
+      "type": "Color Negative",
+      "process": "C-41",
+      "format": null,
+      "exposures": 36,
+      "rolls": 3,
+      "price": 47.99,
+      "regularPrice": 47.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/kodak-ultramax-400-color-film-35mm-36-exposures-3-pack/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2026/09/kodak-ultramax-400-3-pack-35mm-36-exposures.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2026/09/kodak-ultramax-400-3-pack-35mm-36-exposures-200x200.webp",
+        "alt": "Kodak UltraMax 400 35mm color negative film, 3-pack of 36-exposure rolls box front"
+      },
+      "summary": "Key Features\n\nDaylight-Balanced Color Negative Film\n\nISO 400/27° in C-41 Process\n\nRich Saturation, Optimized Skin Tones\n\nFine Grain, Wide Exposure Latitude\n\nIdeal for Scanning and Enlarging\n\nEastman Kodak Packaging with Hang Tab",
+      "descriptionHtml": "<p><b>Kodak Eastman UltraMax 400</b> is a high-speed, daylight-balanced color negative film offering a wide exposure latitude for greater versatility as well as a fine grain structure with consistent and accurate colors. Optimized skin tone reproduction makes this film suitable for portraiture, while a vibrant overall color palette benefits general and outdoor photography. It has a nominal sensitivity of ISO 400/27° and is well-suited to both scanning and enlarging applications.</p>\n<p>This item is three 36-exposure rolls of 35mm film in Eastman Kodak branded packaging with a tab for hanging on a peg board.</p>\n<p>Sending in the whole pack? On the film developing form, choose C-41 Colour and count each roll separately.</p>\n<h4>Frequently asked questions</h4>\n<h4>How many frames do I get on each roll?</h4>\n<p>Each of the three 35mm rolls gives you 36 exposures in a full-frame camera.</p>"
+    },
+    {
       "id": 99609,
       "slug": "kodak-ektacolor-pro-160-35mm-color-negative-film-36-exposures",
       "name": "Kodak Ektacolor Pro 160",
@@ -575,7 +602,7 @@
       "id": 99880,
       "slug": "kodak-ektacolor-pro-400-color-film-35mm-roll-36-exposures",
       "name": "Kodak Ektacolor Pro 400",
-      "fullName": "Kodak Ektacolor Pro 400 35mm Color Negative Film — 36 Exposures",
+      "fullName": "Kodak Ektacolor Pro 400 Color Negative Film — 35mm, 36 Exposures",
       "brand": "Kodak",
       "iso": "400",
       "type": "Color Negative",
@@ -596,7 +623,7 @@
         "alt": "Kodak Ektacolor Pro 400 35mm Color Negative Film — 36 Exposures box front"
       },
       "summary": "Kodak Ektacolor Pro 400 for 35mm cameras, rated ISO 400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight",
-      "descriptionHtml": "<p>Kodak Ektacolor Pro 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Ektacolor Pro 400 Color Negative Film 35mm is a versatile ISO 400 color negative film designed for photographers who want rich color, fine grain, and reliable performance in a wide range of lighting conditions. With 36 exposures per roll, this film produces vibrant color saturation, balanced skin tones, and excellent detail, making it suitable for portraits, street photography, travel, and everyday shooting. Its ISO 400 speed offers flexibility for both outdoor and indoor use without sacrificing image quality. Kodak Ektacolor Pro 400 uses standard C-41 processing, making it easy to develop at most film labs. The combination of sharpness, dynamic range, and classic Kodak color makes it an excellent choice for both casual and professional film photographers.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>"
+      "descriptionHtml": "<p>Kodak Ektacolor Pro 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Ektacolor Pro 400 Color Negative Film 35mm is a versatile ISO 400 color negative film designed for photographers who want rich color, fine grain, and reliable performance in a wide range of lighting conditions. With 36 exposures per roll, this film produces vibrant color saturation, balanced skin tones, and excellent detail, making it suitable for portraits, street photography, travel, and everyday shooting. Its ISO 400 speed offers flexibility for both outdoor and indoor use without sacrificing image quality. Kodak Ektacolor Pro 400 uses standard C-41 processing, making it easy to develop at most film labs. The combination of sharpness, dynamic range, and classic Kodak color makes it an excellent choice for both casual and professional film photographers.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>\n<p>For a daylight portrait, try open shade to soften shadows across the face. When you order developing, select C-41 Colour for Ektacolor Pro 400.</p>"
     },
     {
       "id": 101098,
@@ -683,7 +710,7 @@
       "id": 9531,
       "slug": "kodak-professional-ektar-100-color-negative-film-35mm-roll-film-36-exposures",
       "name": "Kodak Ektar 100",
-      "fullName": "Kodak Ektar 100 35mm Color Negative Film — 36 Exposures",
+      "fullName": "Kodak Ektar 100 Color Negative Film — 35mm, 36 Exposures",
       "brand": "Kodak",
       "iso": "100",
       "type": "Color Negative",
@@ -704,7 +731,7 @@
         "alt": "Kodak Ektar 100 35mm colour negative film — box front"
       },
       "summary": "Kodak Ektar 100 for 35mm cameras, rated ISO 100, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 100\n\nExposures: 36 per roll\n\nProcess: C-41\n\nColour balance: Daylight",
-      "descriptionHtml": "<p>Kodak Ektar 100 is an ISO 100 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>The T-GRAIN emulsion keeps grain tight and scans cleanly. Grain is fine and detail holds up well when the negative is scanned or enlarged.</p>\n<p>Kodak Ektar 100 35mm Color Negative Film is a daylight-balanced ISO 100 film known for its exceptionally fine grain, vivid colors, and excellent sharpness. Its high level of detail and smooth grain structure make it especially well suited to scanning, enlargements, and high-quality prints. With rich color saturation and crisp detail, Ektar 100 is an excellent choice for landscapes, travel, nature, product photography, fashion, and other subjects where color and fine detail are important. Each roll contains 36 exposures and is processed using standard C-41 chemistry.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 100</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>"
+      "descriptionHtml": "<p>Kodak Ektar 100 is an ISO 100 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>The T-GRAIN emulsion keeps grain tight and scans cleanly. Grain is fine and detail holds up well when the negative is scanned or enlarged.</p>\n<p>Kodak Ektar 100 35mm Color Negative Film is a daylight-balanced ISO 100 film known for its exceptionally fine grain, vivid colors, and excellent sharpness. Its high level of detail and smooth grain structure make it especially well suited to scanning, enlargements, and high-quality prints. With rich color saturation and crisp detail, Ektar 100 is an excellent choice for landscapes, travel, nature, product photography, fashion, and other subjects where color and fine detail are important. Each roll contains 36 exposures and is processed using standard C-41 chemistry.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 100</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>\n<p>Planning a large print? Start with a well-lit scene to make the most of Ektar’s fine grain. Choose C-41 Colour and compare scan sizes on the developing form.</p>"
     },
     {
       "id": 39298,
@@ -788,6 +815,33 @@
       "descriptionHtml": "<p>Kodak Kodacolor 100 is an ISO 100 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Capture moments in vivid detail with Kodacolor 100 from Kodak , daylight-balanced color negative film with rich saturation and high sharpness. Its low nominal sensitivity of ISO 100/21° and wide exposure latitude allow shooting in brightly lit, high-contrast environments without sacrificing shadow detail. Featuring consistent color reproduction and a fine grain structure, Kodacolor 100 is an excellent choice for everyday photography.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 100</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>"
     },
     {
+      "id": 99600,
+      "slug": "kodak-kodacolor-200-35mm-film-36-exposures",
+      "name": "Kodak Kodacolor 200",
+      "fullName": "Kodak Kodacolor 200 Color Negative Film — 35mm, 36 Exposures",
+      "brand": "Kodak",
+      "iso": "200",
+      "type": "Color Negative",
+      "process": null,
+      "format": "35mm",
+      "exposures": 36,
+      "rolls": 1,
+      "price": 14.99,
+      "regularPrice": 14.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/kodak-kodacolor-200-35mm-film-36-exposures/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2026/09/kodak-kodacolor-200-35mm-36-exposures.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2026/09/kodak-kodacolor-200-35mm-36-exposures-200x200.webp",
+        "alt": "Kodak Kodacolor 200 35mm Color Negative Film — 36 Exposures box front"
+      },
+      "summary": "Kodak Kodacolor 200 for 35mm cameras, rated ISO 200, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 200\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight",
+      "descriptionHtml": "<p>Kodak Kodacolor 200 is an ISO 200 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Kodacolor 200 35mm Color Negative Film is a reliable and easy-to-use ISO 200 film designed for photographers who want vibrant color, fine grain, and excellent sharpness. This 35mm film roll includes 36 exposures and performs especially well in daylight and bright indoor conditions. Kodacolor 200 delivers classic Kodak color reproduction with balanced skin tones, natural contrast, and wide exposure latitude. Its ISO 200 sensitivity makes it suitable for portraits, travel photography, landscapes, street photography, and everyday use. This Kodak 35mm color film is compatible with standard C-41 processing, making it convenient for both home developing and lab processing. Whether you are new to film photography or an experienced shooter, Kodak Kodacolor 200 offers dependable results with a timeless analog look.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 200</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>\n<p>If your camera has a manual film speed dial, set it to ISO 200 for normal exposure. Select C-41 Colour for developing and scans.</p>"
+    },
+    {
       "id": 8775,
       "slug": "kodak-professional-t-max-100-black-and-white-negative-film-35mm-36-exposures",
       "name": "Kodak Professional T-Max 100",
@@ -818,7 +872,7 @@
       "id": 14420,
       "slug": "kodak-professional-tri-x-400-black-and-white-negative-film-35mm-36-exposures",
       "name": "Kodak Professional Tri-X 400",
-      "fullName": "Kodak Professional Tri-X 400 35mm Black & White Film — 36 Exposures",
+      "fullName": "Kodak Professional Tri-X 400 Black and White Film — 35mm, 36 Exposures",
       "brand": "Kodak",
       "iso": "400",
       "type": "Black & White",
@@ -839,7 +893,7 @@
         "alt": "Kodak Professional Tri-X 400 35mm black & white film — box front"
       },
       "summary": "Kodak Professional Tri-X 400 for 35mm cameras, rated ISO 400, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nProcess: B&W",
-      "descriptionHtml": "<p>Kodak Professional Tri-X 400 is an ISO 400 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>It takes push processing well if you need the extra speed.</p>\n<p>Kodak Professional Tri-X 400 Black and White Negative Film is a classic high-speed panchromatic film designed for a wide array of shooting conditions. Characterized by its fine grain quality, notable edge sharpness, and high resolving power, Tri-X 400 also exhibits a wide exposure latitude with consistent tonality. It has a nominal sensitivity of ISO 400/27° when developed in standard black and white chemistry, and responds well to push processing. As an all-around, highly versatile film, Tri-X 400 is a standard choice for photographing in challenging lighting conditions, as well as when working with subjects that require good depth of field or for faster shutter speeds.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>"
+      "descriptionHtml": "<p>Kodak Professional Tri-X 400 is an ISO 400 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>It takes push processing well if you need the extra speed.</p>\n<p>Kodak Professional Tri-X 400 Black and White Negative Film is a classic high-speed panchromatic film designed for a wide array of shooting conditions. Characterized by its fine grain quality, notable edge sharpness, and high resolving power, Tri-X 400 also exhibits a wide exposure latitude with consistent tonality. It has a nominal sensitivity of ISO 400/27° when developed in standard black and white chemistry, and responds well to push processing. As an all-around, highly versatile film, Tri-X 400 is a standard choice for photographing in challenging lighting conditions, as well as when working with subjects that require good depth of field or for faster shutter speeds.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>\n<p>For normal development at ISO 400, choose Black & White on the developing form. If you exposed the entire roll for a push, tell the lab when you order.</p>"
     },
     {
       "id": 118557,
@@ -867,6 +921,33 @@
       },
       "summary": "Kodak UltraMax 400 for 35mm cameras, rated ISO 400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 400\n\nPack: 3 rolls, 24 exposures each\n\nProcess: C-41\n\nColour balance: Daylight\n\nSold as: the complete sealed manufacturer pack — it is not split",
       "descriptionHtml": "<p>Kodak UltraMax 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. This listing is a pack of 3 rolls, 24 exposures each. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak UltraMax 400 is a versatile ISO 400 35mm color negative film featuring vivid colors, fine grain, sharp detail, and reliable performance across a wide range of shooting conditions. Includes 3 rolls with 24 exposures each.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Pack:</strong> 3 rolls, 24 exposures each</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n<li><strong>Sold as:</strong> the complete sealed manufacturer pack — it is not split</li>\n</ul>\n<p>When you’re ready to order C-41 developing, count the rolls you’re sending in. You can bring them to the lab or use a local drop-off point.</p>"
+    },
+    {
+      "id": 12087,
+      "slug": "kodak-ultramax-400-color-negative-film-35mm-roll-film-36-exposures",
+      "name": "Kodak UltraMax 400",
+      "fullName": "Kodak UltraMax 400 Color Negative Film — 35mm, 36 Exposures",
+      "brand": "Kodak",
+      "iso": "400",
+      "type": "Color Negative",
+      "process": null,
+      "format": "35mm",
+      "exposures": 36,
+      "rolls": 1,
+      "price": 16.99,
+      "regularPrice": 16.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/kodak-ultramax-400-color-negative-film-35mm-roll-film-36-exposures/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2026/09/kodak-ultramax-400-35mm-36-exposures.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2026/09/kodak-ultramax-400-35mm-36-exposures-200x200.webp",
+        "alt": "Kodak UltraMax 400 35mm Color Negative Film — 36 Exposures box front"
+      },
+      "summary": "Kodak UltraMax 400 for 35mm cameras, rated ISO 400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight\n\nPackaging: Eastman Kodak packaging",
+      "descriptionHtml": "<p>Kodak UltraMax 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Eastman UltraMax 400 is a high-speed, daylight-balanced color negative film offering a wide exposure latitude for greater versatility as well as a fine grain structure with consistent and accurate colors. Optimized skin tone reproduction makes this film suitable for portraiture, while a vibrant overall color palette benefits general and outdoor photography. It has a nominal sensitivity of ISO 400/27° and is well-suited to both scanning and enlarging applications.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n<li><strong>Packaging:</strong> Eastman Kodak packaging</li>\n</ul>\n<p>If you spent part of the day indoors and the rest outside, the whole roll still goes through the same process. Choose C-41 Colour on the developing form.</p>"
     },
     {
       "id": 6725,
