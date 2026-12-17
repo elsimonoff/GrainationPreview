@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T06:12:22.913Z",
+ "generatedAt": "2026-12-17T13:24:02.490Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-16T07:00:40.436Z",
@@ -609,7 +609,7 @@
    ]
   },
   "ILFORD FP4 Plus 125": {
-   "fetchedAt": "2026-12-07T13:55:02.704Z",
+   "fetchedAt": "2026-12-17T13:22:07.648Z",
    "source": {
     "kind": "search",
     "query": "\"ILFORD FP4 Plus 125\""
@@ -817,7 +817,7 @@
    ]
   },
   "ILFORD SFX 200": {
-   "fetchedAt": "2026-12-07T13:55:11.737Z",
+   "fetchedAt": "2026-12-17T13:22:12.054Z",
    "source": {
     "kind": "search",
     "query": "\"ILFORD SFX 200\""
@@ -1279,7 +1279,7 @@
    "photos": []
   },
   "Kodak Ektapan 400": {
-   "fetchedAt": "2026-12-07T13:56:10.697Z",
+   "fetchedAt": "2026-12-17T13:22:14.964Z",
    "source": {
     "kind": "search",
     "query": "\"Kodak Ektapan 400\""
@@ -1295,7 +1295,7 @@
    "photos": []
   },
   "Kodak Ektar 100": {
-   "fetchedAt": "2026-12-10T05:56:09.355Z",
+   "fetchedAt": "2026-12-17T13:22:19.545Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak Ektar 100 film"
@@ -1382,7 +1382,7 @@
      "pageUrl": "https://commons.wikimedia.org/wiki/File:Phare_de_Vallauris,_2025.jpg",
      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Phare_de_Vallauris%2C_2025.jpg/960px-Phare_de_Vallauris%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "width": 800,
-     "height": 1201,
+     "height": 1197,
      "full": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Phare_de_Vallauris%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
      "cameras": [],
      "lenses": [
@@ -1577,7 +1577,7 @@
    ]
   },
   "Kodak Gold 200": {
-   "fetchedAt": "2026-12-07T13:57:00.285Z",
+   "fetchedAt": "2026-12-17T13:23:02.498Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak Gold 200 film"
@@ -1860,8 +1860,136 @@
    },
    "photos": []
   },
+  "Kodak Kodacolor 200": {
+   "fetchedAt": "2026-12-17T13:23:06.968Z",
+   "source": {
+    "kind": "category",
+    "title": "Category:Photographs taken on Kodacolor 200"
+   },
+   "photos": [
+    {
+     "site": "Wikimedia Commons",
+     "title": "A lamp post at City Palace, Udaipur City, Rajasthan State, India",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:A_lamp_post_at_City_Palace,_Udaipur_City,_Rajasthan_State,_India.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/A_lamp_post_at_City_Palace%2C_Udaipur_City%2C_Rajasthan_State%2C_India.jpg/960px-A_lamp_post_at_City_Palace%2C_Udaipur_City%2C_Rajasthan_State%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 800,
+     "height": 569,
+     "full": "https://upload.wikimedia.org/wikipedia/commons/a/ad/A_lamp_post_at_City_Palace%2C_Udaipur_City%2C_Rajasthan_State%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "cameras": [
+      "Lomo LC-A+"
+     ],
+     "lenses": [
+      "35mm film"
+     ],
+     "format": null,
+     "films": [
+      "Kodacolor 200"
+     ],
+     "device": "Lomography Cosina CT-1A",
+     "date": "2018-12-20",
+     "author": "Veera.sj",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "description": "A lamp post at City Palace, Udaipur City, Rajasthan State, India"
+    },
+    {
+     "site": "Wikimedia Commons",
+     "title": "The statue of Devi Lal Samar at the entrance of Bharatiya Lok Kala Mandal (Indian Public Society for Arts) in Udaipur City, Rajasthan State, India",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:The_statue_of_Devi_Lal_Samar_at_the_entrance_of_Bharatiya_Lok_Kala_Mandal_(Indian_Public_Society_for_Arts)_in_Udaipur_City,_Rajasthan_State,_India.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_statue_of_Devi_Lal_Samar_at_the_entrance_of_Bharatiya_Lok_Kala_Mandal_%28Indian_Public_Society_for_Arts%29_in_Udaipur_City%2C_Rajasthan_State%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 800,
+     "height": 1167,
+     "full": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_statue_of_Devi_Lal_Samar_at_the_entrance_of_Bharatiya_Lok_Kala_Mandal_%28Indian_Public_Society_for_Arts%29_in_Udaipur_City%2C_Rajasthan_State%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "cameras": [
+      "Lomo LC-A+"
+     ],
+     "lenses": [
+      "35mm film"
+     ],
+     "format": null,
+     "films": [
+      "Kodacolor 200"
+     ],
+     "device": "Lomography Lomo LC-A",
+     "date": "2019-03-30",
+     "author": "Veera.sj",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "description": "Devilal Samar (born 1912) was the founder-director of a folk-theatre museum called the Bharatiya Lok Kala Mandal in Udaipur in Rajasthan in India"
+    },
+    {
+     "site": "Wikimedia Commons",
+     "title": "Blue Sky - City Palace - Udaipur",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Blue_Sky_-_City_Palace_-_Udaipur.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Blue_Sky_-_City_Palace_-_Udaipur.jpg/960px-Blue_Sky_-_City_Palace_-_Udaipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 800,
+     "height": 549,
+     "full": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Blue_Sky_-_City_Palace_-_Udaipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "cameras": [
+      "Lomo LC-A+"
+     ],
+     "lenses": [],
+     "format": null,
+     "films": [
+      "Kodacolor 200"
+     ],
+     "device": "NORITSU KOKI EZ Controller",
+     "date": "2018-10-27",
+     "author": "Veera.sj",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "description": "The user has wound a 35mm roll of Kodacolor 200 to redscale by himself and experimented how Blue Sky appears on it. The profound effect of Vignetting (darkening of corners) can be seen in this lomograph, and the sky shows a subdued hue of blue (because sensitivity of a redscale f"
+    },
+    {
+     "site": "Wikimedia Commons",
+     "title": "Puppets at City Palace, Udaipur, Rajasthan",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Puppets_at_City_Palace,_Udaipur,_Rajasthan.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Puppets_at_City_Palace%2C_Udaipur%2C_Rajasthan.jpg/960px-Puppets_at_City_Palace%2C_Udaipur%2C_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 800,
+     "height": 553,
+     "full": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Puppets_at_City_Palace%2C_Udaipur%2C_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "cameras": [
+      "Lomo LC-A+"
+     ],
+     "lenses": [],
+     "format": null,
+     "films": [
+      "Kodacolor 200"
+     ],
+     "device": "Lomography LOMO LC-A+",
+     "date": "2018-10-27",
+     "author": "Veera.sj",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "description": "These puppets at a store for sale, were shot with a Lomo LC-A+, on Kodacolor 200. The user has flipped the sides of a regular 35mm color film roll and loaded on to the camera to shoot in redscale."
+    },
+    {
+     "site": "Wikimedia Commons",
+     "title": "Camels at Fateh Sagar - Lomo LCA plus - Kodacolor 200",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Camels_at_Fateh_Sagar_-_Lomo_LCA_plus_-_Kodacolor_200.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/70/Camels_at_Fateh_Sagar_-_Lomo_LCA_plus_-_Kodacolor_200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 800,
+     "height": 543,
+     "full": "https://upload.wikimedia.org/wikipedia/commons/7/70/Camels_at_Fateh_Sagar_-_Lomo_LCA_plus_-_Kodacolor_200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "cameras": [
+      "Lomo LC-A+"
+     ],
+     "lenses": [],
+     "format": null,
+     "films": [
+      "Kodacolor 200"
+     ],
+     "device": "Lomography Lomo LC-A+",
+     "date": "2018-11-12",
+     "author": "Veera.sj",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "description": "Camels at Fateh Sagar. The backlighting is the sunset. The user has wound a normal 35mm roll of Kodacolor 200 by himself to a redscale film. Since the sensitivity of the film decreases when redscaled, it is overexposed. (Exposed at ISO 100 of Lomo LC-A+ camera.) The image flipped"
+    }
+   ]
+  },
   "Kodak Professional T-Max 100": {
-   "fetchedAt": "2026-12-07T13:57:07.739Z",
+   "fetchedAt": "2026-12-17T13:23:09.989Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak T-MAX 100 films"
@@ -2144,7 +2272,7 @@
    ]
   },
   "Kodak Professional Tri-X 400": {
-   "fetchedAt": "2026-12-07T13:57:10.745Z",
+   "fetchedAt": "2026-12-17T13:23:12.976Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak TRI-X film"
@@ -2432,7 +2560,7 @@
    ]
   },
   "Kodak UltraMax 400": {
-   "fetchedAt": "2026-12-07T13:57:13.710Z",
+   "fetchedAt": "2026-12-17T13:24:01.038Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak UltraMax 400 film"
