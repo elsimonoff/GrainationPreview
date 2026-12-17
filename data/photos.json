@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:16:08.675Z",
+ "generatedAt": "2026-12-17T22:53:03.232Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-16T07:00:40.436Z",
@@ -2781,7 +2781,7 @@
    ]
   },
   "Lomography Analogue Trio Mixed Film Pack": {
-   "fetchedAt": "2026-12-07T13:58:01.846Z",
+   "fetchedAt": "2026-12-17T22:52:15.175Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography Color Negative\""
@@ -2897,7 +2897,7 @@
    "photos": []
   },
   "Lomography Potsdam Kino 100": {
-   "fetchedAt": "2026-12-07T13:58:13.776Z",
+   "fetchedAt": "2026-12-17T22:52:22.583Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography Potsdam Kino 100\""
@@ -3005,7 +3005,7 @@
    "photos": []
   },
   "Rollei Retro 80S": {
-   "fetchedAt": "2026-12-07T13:59:02.049Z",
+   "fetchedAt": "2026-12-17T22:52:26.006Z",
    "source": {
     "kind": "search",
     "query": "\"Rollei Retro 80S\""
@@ -3059,29 +3059,6 @@
     },
     {
      "site": "Wikimedia Commons",
-     "title": "2 Herbertstrasse St Pauli 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/a/a3/2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "Herbertstrasse in St. Pauli seen from Davidstrasse (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
      "title": "3 S-Bhf Dammtor 260818 IIIc Summitar 5cm Rollei Retro 80S",
      "pageUrl": "https://commons.wikimedia.org/wiki/File:3_S-Bhf_Dammtor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/3_S-Bhf_Dammtor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-3_S-Bhf_Dammtor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3102,6 +3079,29 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
      "description": "Hamburg Dammtor railway station (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
+    },
+    {
+     "site": "Wikimedia Commons",
+     "title": "2 Herbertstrasse St Pauli 260818 IIIc Summitar 5cm Rollei Retro 80S",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 800,
+     "height": 533,
+     "full": "https://upload.wikimedia.org/wikipedia/commons/a/a3/2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "cameras": [
+      "Leica III"
+     ],
+     "lenses": [],
+     "format": null,
+     "films": [
+      "Rollei films"
+     ],
+     "device": "Canon CanoScan 5600F",
+     "date": "2018-08-26",
+     "author": "NAC",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "description": "Herbertstrasse in St. Pauli seen from Davidstrasse (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
     },
     {
      "site": "Wikimedia Commons",
@@ -3290,7 +3290,7 @@
    ]
   },
   "Rollei RPX 100": {
-   "fetchedAt": "2026-12-07T13:59:04.858Z",
+   "fetchedAt": "2026-12-17T22:53:00.253Z",
    "source": {
     "kind": "search",
     "query": "\"Rollei RPX 100\""
