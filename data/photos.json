@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T09:48:37.368Z",
+ "generatedAt": "2026-12-18T16:21:40.519Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-16T07:00:40.436Z",
@@ -427,7 +427,7 @@
    "photos": []
   },
   "Foma Ortho 400": {
-   "fetchedAt": "2026-12-11T12:16:08.814Z",
+   "fetchedAt": "2026-12-18T16:21:31.251Z",
    "source": {
     "kind": "search",
     "query": "\"Foma Ortho 400\""
@@ -2873,7 +2873,7 @@
    "photos": []
   },
   "Lomography LomoChrome Metropolis XR": {
-   "fetchedAt": "2026-12-11T12:17:01.001Z",
+   "fetchedAt": "2026-12-18T16:21:34.212Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography LomoChrome Metropolis XR\""
@@ -2881,7 +2881,7 @@
    "photos": []
   },
   "Lomography LomoChrome Purple Pétillant": {
-   "fetchedAt": "2026-12-11T12:17:02.376Z",
+   "fetchedAt": "2026-12-18T16:21:35.731Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography LomoChrome Purple Pétillant\""
