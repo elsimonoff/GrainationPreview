@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:21:40.519Z",
+ "generatedAt": "2026-12-18T21:22:13.337Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-16T07:00:40.436Z",
@@ -2973,7 +2973,7 @@
    ]
   },
   "Lucky C200": {
-   "fetchedAt": "2026-12-11T12:17:03.978Z",
+   "fetchedAt": "2026-12-18T21:22:08.628Z",
    "source": {
     "kind": "search",
     "query": "\"Lucky C200\""
@@ -2981,7 +2981,7 @@
    "photos": []
   },
   "Lucky C400": {
-   "fetchedAt": "2026-12-11T12:17:05.343Z",
+   "fetchedAt": "2026-12-18T21:22:10.120Z",
    "source": {
     "kind": "search",
     "query": "\"Lucky C400\""
@@ -3379,7 +3379,7 @@
    ]
   },
   "Rollei Superpan 200": {
-   "fetchedAt": "2026-12-11T12:17:08.631Z",
+   "fetchedAt": "2026-12-18T21:22:13.337Z",
    "source": {
     "kind": "search",
     "query": "\"Rollei Superpan 200\""
