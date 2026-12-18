@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T02:28:21.870Z",
+ "generatedAt": "2026-12-18T09:48:37.368Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-16T07:00:40.436Z",
@@ -1271,7 +1271,7 @@
    "photos": []
   },
   "Kodak Ektacolor Pro 800": {
-   "fetchedAt": "2026-12-10T22:59:58.875Z",
+   "fetchedAt": "2026-12-18T09:48:35.969Z",
    "source": {
     "kind": "search",
     "query": "\"Kodak Ektacolor Pro 800\""
@@ -2889,7 +2889,7 @@
    "photos": []
   },
   "Lomography MonoChrome Duet": {
-   "fetchedAt": "2026-12-07T13:58:10.849Z",
+   "fetchedAt": "2026-12-18T09:48:37.368Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography MonoChrome Duet\""
