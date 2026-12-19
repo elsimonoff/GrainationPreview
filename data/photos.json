@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T06:25:35.229Z",
+ "generatedAt": "2026-12-19T18:32:15.336Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-16T07:00:40.436Z",
@@ -1206,14 +1206,6 @@
    "source": {
     "kind": "search",
     "query": "\"Kodak Ektacolor Pro 160\""
-   },
-   "photos": []
-  },
-  "Kodak Ektacolor Pro 800": {
-   "fetchedAt": "2026-12-18T09:48:35.969Z",
-   "source": {
-    "kind": "search",
-    "query": "\"Kodak Ektacolor Pro 800\""
    },
    "photos": []
   },
