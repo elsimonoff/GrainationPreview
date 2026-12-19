@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:22:13.337Z",
+ "generatedAt": "2026-12-19T00:39:52.655Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-16T07:00:40.436Z",
@@ -522,59 +522,6 @@
      "license": "CC BY 2.0",
      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
      "description": "Shot with a Minox 35 GT-E Minox Color-Minotar 35mm f/2.8 lens Ilford Delta 100 film Shot at EI 400 and pushed +2 Developed in the Ego Lab using XTOL (1:1, 8:46min at 74F, agitating first and each minute) Scanned with a Coolscan 9000ED"
-    }
-   ]
-  },
-  "ILFORD Delta 3200 Professional": {
-   "fetchedAt": "2026-12-15T14:15:13.782Z",
-   "source": {
-    "kind": "search",
-    "query": "\"ILFORD Delta 3200\""
-   },
-   "photos": [
-    {
-     "site": "Wikimedia Commons",
-     "title": "Confessor in Baltimore playing at Maryland Deathfest 2012",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Confessor_in_Baltimore_playing_at_Maryland_Deathfest_2012.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Confessor_in_Baltimore_playing_at_Maryland_Deathfest_2012.jpg/960px-Confessor_in_Baltimore_playing_at_Maryland_Deathfest_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 671,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Confessor_in_Baltimore_playing_at_Maryland_Deathfest_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Mamiya M645 1000s"
-     ],
-     "lenses": [],
-     "format": "120 film",
-     "films": [],
-     "device": "EPSON Perfection 4490",
-     "date": "2012-05-25",
-     "author": "WaeDC",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "description": "Confessor in Baltimore playing at Maryland Deathfest 2012"
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "All I want for Christmas... - Flickr - chris lovelock",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:All_I_want_for_Christmas..._-_Flickr_-_chris_lovelock.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/All_I_want_for_Christmas..._-_Flickr_-_chris_lovelock.jpg/960px-All_I_want_for_Christmas..._-_Flickr_-_chris_lovelock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 1184,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/e/eb/All_I_want_for_Christmas..._-_Flickr_-_chris_lovelock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Pentax LX"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "2020-12-01"
-     ],
-     "device": "Pentax LX",
-     "date": "Taken on 1",
-     "author": "chris lovelock",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "description": "Pentax LX Ilford Delta 3200"
     }
    ]
   },
@@ -1259,14 +1206,6 @@
    "source": {
     "kind": "search",
     "query": "\"Kodak Ektacolor Pro 160\""
-   },
-   "photos": []
-  },
-  "Kodak Ektacolor Pro 400": {
-   "fetchedAt": "2026-12-17T06:12:21.454Z",
-   "source": {
-    "kind": "search",
-    "query": "\"Kodak Ektacolor Pro 400\""
    },
    "photos": []
   },
@@ -2857,7 +2796,7 @@
    ]
   },
   "Lomography LomoChrome Classicolor 200": {
-   "fetchedAt": "2026-12-11T12:16:13.213Z",
+   "fetchedAt": "2026-12-19T00:39:52.655Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography LomoChrome Classicolor 200\""
