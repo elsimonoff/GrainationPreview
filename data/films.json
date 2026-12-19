@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T18:32:15.108Z",
+  "updatedAt": "2026-12-19T22:15:51.791Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 51,
+  "inStockCount": 50,
   "films": [
     {
       "id": 34908,
@@ -489,33 +489,6 @@
       },
       "summary": "Kentmere Pan 200 for 35mm cameras, rated ISO 200, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 200\n\nPack: single roll, 36 exposures\n\nProcess: B&W",
       "descriptionHtml": "<p>Kentmere Pan 200 is an ISO 200 black & white film for 35mm cameras. This listing is a single 36-exposure roll. It is developed in normal black & white chemistry.</p>\n<p>It is the everyday black & white roll — dependable rather than exotic, and priced that way.</p>\n<p>Kentmere PAN 200 35mm Film is a medium-speed black-and-white negative film offering excellent sharpness , fine grain , and a wide tonal range . Manufactured by Harman Technology (the makers of ILFORD), this film is perfect for photographers seeking high-quality black-and-white results at a budget-friendly price. With an ISO 200 rating , PAN 200 provides flexibility for a variety of lighting conditions—great for outdoor, travel, and general-purpose shooting . Its medium contrast and smooth gradation make it a strong choice for portraits, architecture, and landscape photography , delivering classic monochrome aesthetics with a professional feel. Compatible with standard black-and-white chemistry , Kentmere PAN 200 is easy to develop at home or at the lab. It’s ideal for both film newcomers and experienced photographers who want reliable performance without breaking the bank.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 200</li>\n<li><strong>Pack:</strong> single roll, 36 exposures</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>"
-    },
-    {
-      "id": 12588,
-      "slug": "kentmere-pan-400-black-and-white-negative-film-35mm-roll-film-36-exposures",
-      "name": "Kentmere Pan 400",
-      "fullName": "Kentmere Pan 400 Black and White Film — 35mm, 36 Exposures",
-      "brand": "Kentmere",
-      "iso": "400",
-      "type": "Black & White",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 1,
-      "price": 11.99,
-      "regularPrice": 11.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/kentmere-pan-400-black-and-white-negative-film-35mm-roll-film-36-exposures/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2024/02/Kentmere-Pan-400-bw-35mm-film-36exp.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2024/02/Kentmere-Pan-400-bw-35mm-film-36exp-200x200.webp",
-        "alt": "Kentmere Pan 400 35mm black & white film — box front"
-      },
-      "summary": "Kentmere Pan 400 for 35mm cameras, rated ISO 400, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 400\n\nPack: single roll, 36 exposures\n\nProcess: B&W",
-      "descriptionHtml": "<p>Kentmere Pan 400 is an ISO 400 black & white film for 35mm cameras. This listing is a single 36-exposure roll. It is developed in normal black & white chemistry.</p>\n<p>It is the everyday black & white roll — dependable rather than exotic, and priced that way.</p>\n<p>Kentmere Pan 400 is a high-speed, fine-grained black and white negative film, making it an excellent choice for a variety of photographic applications. With an ISO of 400, it offers great versatility in different lighting conditions, from bright outdoor environments to controlled studio settings. This film provides sharp images with a broad tonal range, making it suitable for everything from portraits and landscapes to action photography and everyday snapshots. Its fine grain ensures detailed and crisp images, while its wide exposure latitude offers forgiveness for exposure variations.</p>\n<p>For a walk that takes you from open streets to shaded doorways, start at ISO 400 and check your meter as the light changes. Choose Black & White for development.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Pack:</strong> single roll, 36 exposures</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>"
     },
     {
       "id": 39275,
