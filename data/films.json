@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:13:00.964Z",
+  "updatedAt": "2026-12-22T22:07:25.235Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
   "inStockCount": 50,
@@ -543,6 +543,33 @@
       },
       "summary": "Kodak Ektacolor Pro 160 for 35mm cameras, rated ISO 160, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 160\n\nPack: single roll, 36 exposures\n\nProcess: C-41\n\nColour balance: Daylight",
       "descriptionHtml": "<p>Kodak Ektacolor Pro 160 is an ISO 160 daylight-balanced colour negative film for 35mm cameras. This listing is a single 36-exposure roll. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Ektacolor Pro 160 is a daylight-balanced ISO 160 color negative film designed for natural skin tones, soft and accurate colors, ultra-fine grain, and excellent detail. Its wide exposure latitude makes it a versatile choice for portraits, weddings, lifestyle, travel, street photography, and everyday shooting. Each roll contains 36 exposures of 35mm film and is processed using standard C-41 chemistry. Kodak also highlights the Ektacolor Pro family for its scanning performance, making it particularly suitable for hybrid film-to-digital workflows.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 160</li>\n<li><strong>Pack:</strong> single roll, 36 exposures</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>\n<p>Choose C-41 colour on the film developing order form. For orders outside Toronto, see how to mail your film.</p>"
+    },
+    {
+      "id": 99880,
+      "slug": "kodak-ektacolor-pro-400-color-film-35mm-roll-36-exposures",
+      "name": "Kodak Ektacolor Pro 400",
+      "fullName": "Kodak Ektacolor Pro 400 Color Negative Film — 35mm, 36 Exposures",
+      "brand": "Kodak",
+      "iso": "400",
+      "type": "Color Negative",
+      "process": null,
+      "format": "35mm",
+      "exposures": 36,
+      "rolls": 1,
+      "price": 28.99,
+      "regularPrice": 28.99,
+      "onSale": false,
+      "currency": "CAD",
+      "lowStock": null,
+      "stockText": "In stock",
+      "url": "https://graination.ca/product/kodak-ektacolor-pro-400-color-film-35mm-roll-36-exposures/",
+      "image": {
+        "src": "https://graination.ca/wp-content/uploads/2026/09/kodak-ektacolor-pro-400-35mm-36-exposures.webp",
+        "thumb": "https://graination.ca/wp-content/uploads/2026/09/kodak-ektacolor-pro-400-35mm-36-exposures-200x200.webp",
+        "alt": "Kodak Ektacolor Pro 400 35mm Color Negative Film — 36 Exposures box front"
+      },
+      "summary": "Kodak Ektacolor Pro 400 for 35mm cameras, rated ISO 400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight",
+      "descriptionHtml": "<p>Kodak Ektacolor Pro 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Ektacolor Pro 400 Color Negative Film 35mm is a versatile ISO 400 color negative film designed for photographers who want rich color, fine grain, and reliable performance in a wide range of lighting conditions. With 36 exposures per roll, this film produces vibrant color saturation, balanced skin tones, and excellent detail, making it suitable for portraits, street photography, travel, and everyday shooting. Its ISO 400 speed offers flexibility for both outdoor and indoor use without sacrificing image quality. Kodak Ektacolor Pro 400 uses standard C-41 processing, making it easy to develop at most film labs. The combination of sharpness, dynamic range, and classic Kodak color makes it an excellent choice for both casual and professional film photographers.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n</ul>\n<p>For a daylight portrait, try open shade to soften shadows across the face. When you order developing, select C-41 Colour for Ektacolor Pro 400.</p>"
     },
     {
       "id": 8686,
@@ -1164,33 +1191,6 @@
       },
       "summary": "Lucky C400 is an ISO 400 daylight-balanced colour negative film for 35mm (135) cameras. Develop using the C-41 process. One DX-coded roll with 36 exposures.",
       "descriptionHtml": "<p>Load Lucky C400 for colour photography with your 35mm (135) camera. Its ISO 400 speed offers more shutter-speed flexibility than ISO 200 film when the light changes. This daylight-balanced colour negative film uses standard C-41 processing.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm (135)</li>\n<li><strong>Film type:</strong> Colour negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n<li><strong>Processing:</strong> C-41</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Cartridge:</strong> DX-coded</li>\n<li><strong>Pack size:</strong> One roll</li>\n</ul>\n<p>For cameras that accept standard 35mm film cartridges. Set ISO manually if your camera does not read DX codes.</p>\n<p>Keep unexposed film cool and dry, away from heat and direct sunlight. Allow refrigerated film to reach room temperature before opening its sealed packaging.</p>\n<p>If you set the speed by hand, check that the dial reads ISO 400 before the first frame. Select C-41 Colour to develop the film.</p>"
-    },
-    {
-      "id": 36020,
-      "slug": "rollei-infrared-400-black-and-white-negative-film-35mm-roll-film-36-exposures-3",
-      "name": "Rollei Infrared 400",
-      "fullName": "Rollei Infrared 400 Black and White Film — 35mm, 36 Exposures",
-      "brand": "Rollei",
-      "iso": "400",
-      "type": "Black & White",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 1,
-      "price": 18.99,
-      "regularPrice": 18.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/rollei-infrared-400-black-and-white-negative-film-35mm-roll-film-36-exposures-3/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2024/11/Rollei-Infrared-400-Black-and-White-Negative-Film-35mm-Roll-Film-36-Exposures--scaled.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2024/11/Rollei-Infrared-400-Black-and-White-Negative-Film-35mm-Roll-Film-36-Exposures--200x200.webp",
-        "alt": "Rollei Infrared 35mm film box with a red band"
-      },
-      "summary": "Rollei Infrared 400 for 35mm cameras, rated ISO 400, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nProcess: B&W",
-      "descriptionHtml": "<p>Rollei Infrared 400 is an ISO 400 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>It reaches into the near infrared, so it needs an infrared filter to give you the effect you are after.</p>\n<p>The Rollei Infrared 400 Black and White Negative Film in 35mm format with 36 exposures is a high-speed ISO 400 film, perfect for photographers looking to explore the world of infrared black-and-white photography. This film offers extended sensitivity into the infrared spectrum, allowing for unique creative effects like glowing foliage and dramatic contrast when used with infrared filters. Ideal for landscapes, architecture, and experimental photography, Rollei Infrared 400 delivers fine grain, sharp detail, and a rich tonal range, even in challenging lighting conditions. Its high-speed performance ensures versatility, making it suitable for low-light scenarios and fast-moving subjects. The film captures stunning infrared effects, enhancing contrast and edge definition, offering photographers an opportunity to create otherworldly black-and-white images. Rollei Infrared 400 is easy to process using standard black-and-white chemistry, making it accessible to both home developers and professional labs. If you’re looking to add a creative twist to your black-and-white photography, this film is the perfect choice.</p>\n<p>For the infrared effect, use an infrared filter and follow its exposure guidance. The filter changes what reaches the film. You still order standard black and white processing.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>"
     },
     {
       "id": 36024,
