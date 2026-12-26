@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:11:24.374Z",
+ "generatedAt": "2026-12-26T23:44:30.467Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-23T17:56:33.608Z",
@@ -2760,7 +2760,7 @@
    "photos": []
   },
   "Lomography LomoChrome Metropolis XR": {
-   "fetchedAt": "2026-12-18T16:21:34.212Z",
+   "fetchedAt": "2026-12-26T23:44:22.904Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography LomoChrome Metropolis XR\""
@@ -2768,7 +2768,7 @@
    "photos": []
   },
   "Lomography LomoChrome Purple Pétillant": {
-   "fetchedAt": "2026-12-18T16:21:35.731Z",
+   "fetchedAt": "2026-12-26T23:44:24.450Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography LomoChrome Purple Pétillant\""
@@ -2776,7 +2776,7 @@
    "photos": []
   },
   "Lomography MonoChrome Duet": {
-   "fetchedAt": "2026-12-18T09:48:37.368Z",
+   "fetchedAt": "2026-12-26T23:44:26.152Z",
    "source": {
     "kind": "search",
     "query": "\"Lomography MonoChrome Duet\""
