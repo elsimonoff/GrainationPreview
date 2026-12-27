@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:42:05.234Z",
+ "generatedAt": "2026-12-27T18:55:53.517Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-23T17:56:33.608Z",
@@ -354,59 +354,6 @@
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
      "description": "UIC number of FS Shimmns 31 83 466 8 907-4 at Arth-Goldau railway station (scan from negative, AgfaPhoto APX 400 (new emulsion), Leica IIIc, Summitar 5 cm f/2)."
-    }
-   ]
-  },
-  "CineStill 800T": {
-   "fetchedAt": "2026-12-20T13:30:07.527Z",
-   "source": {
-    "kind": "search",
-    "query": "\"CineStill 800T\""
-   },
-   "photos": [
-    {
-     "site": "Wikimedia Commons",
-     "title": "Rows in Parallel - Flickr - incidencematrix",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Rows_in_Parallel_-_Flickr_-_incidencematrix.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Rows_in_Parallel_-_Flickr_-_incidencematrix.jpg/960px-Rows_in_Parallel_-_Flickr_-_incidencematrix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 530,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Rows_in_Parallel_-_Flickr_-_incidencematrix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Minox 35 GT-E"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "2024-02-08"
-     ],
-     "device": "Minox 35 GT-E",
-     "date": "Taken on 8",
-     "author": "incidencematrix",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "description": "Shot with Minox 35 GT-E Minox Color-Minotar 35mm f/2.8 lens Cinestill 800T film"
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "U-Bahn Haltestelle – Subway stop – Wettersteinplatz München - Flickr - markus spiske",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:U-Bahn_Haltestelle_%E2%80%93_Subway_stop_%E2%80%93_Wettersteinplatz_M%C3%BCnchen_-_Flickr_-_markus_spiske.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/U-Bahn_Haltestelle_%E2%80%93_Subway_stop_%E2%80%93_Wettersteinplatz_M%C3%BCnchen_-_Flickr_-_markus_spiske.jpg/960px-U-Bahn_Haltestelle_%E2%80%93_Subway_stop_%E2%80%93_Wettersteinplatz_M%C3%BCnchen_-_Flickr_-_markus_spiske.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/7/7e/U-Bahn_Haltestelle_%E2%80%93_Subway_stop_%E2%80%93_Wettersteinplatz_M%C3%BCnchen_-_Flickr_-_markus_spiske.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "2023-02-10"
-     ],
-     "device": "Leica M6",
-     "date": "Taken on 1",
-     "author": "Markus Spiske from Forchheim, Bavaria Upper Franconia",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "description": "Leica M6 (1987), Summilux-M 1.4 35mm (1983). Hi-Res analog scan by www.nimmfilm.de – CineStill 800 Tungsten (pushed 1 stopp)"
     }
    ]
   },
@@ -921,7 +868,7 @@
    ]
   },
   "Kentmere Pan 200": {
-   "fetchedAt": "2026-12-16T07:02:02.644Z",
+   "fetchedAt": "2026-12-27T18:55:44.304Z",
    "source": {
     "kind": "search",
     "query": "\"Kentmere Pan 200\""
@@ -2667,14 +2614,6 @@
     }
    ]
   },
-  "Lomography Analogue Trio Mixed Film Pack": {
-   "fetchedAt": "2026-12-25T20:38:01.173Z",
-   "source": {
-    "kind": "search",
-    "query": "\"Lomography Color Negative\""
-   },
-   "photos": []
-  },
   "Lomography Babylon Kino 13": {
    "fetchedAt": "2026-12-26T15:44:56.436Z",
    "source": {
@@ -3220,7 +3159,7 @@
    ]
   },
   "Rollei RPX 25": {
-   "fetchedAt": "2026-12-18T02:28:18.568Z",
+   "fetchedAt": "2026-12-27T18:55:50.276Z",
    "source": {
     "kind": "search",
     "query": "\"Rollei RPX 25\""

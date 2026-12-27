@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T17:56:31.867Z",
+  "updatedAt": "2026-12-27T18:55:42.480Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 50,
+  "inStockCount": 48,
   "films": [
     {
       "id": 34908,
@@ -57,33 +57,6 @@
       },
       "summary": "AgfaPhoto APX 400 Professional for 35mm cameras, rated ISO 400, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nProcess: B&W\n\nPush processing: 1600",
       "descriptionHtml": "<p>AgfaPhoto APX 400 Professional is an ISO 400 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>The AgfaPhoto APX 400 Professional Black and White Negative Film offers high-speed ISO 400 versatility, delivering sharp detail and rich contrast for stunning monochrome images. This 35mm roll film with 36 exposures is ideal for capturing dynamic scenes in a variety of lighting conditions, from low light to bright daylight. Its fine grain structure ensures that every shot is crisp, clear, and professional-looking, making it perfect for street photography, portraits, and action shots. AgfaPhoto APX 400 is designed to handle fast-moving subjects and challenging lighting, giving photographers the flexibility they need for creative expression. This film produces deep blacks and bright highlights with smooth tonal transitions, embodying the classic look of black-and-white photography. It develops easily using standard black-and-white chemical processes, making it a favorite among both enthusiasts and professionals.</p>\n<p>For action, start at the rated speed of ISO 400. If you metered at EI 1600, ask for a push when ordering black and white processing. For a slower stock in bright light, compare the slower APX stock.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n<li><strong>Push processing:</strong> 1600</li>\n</ul>"
-    },
-    {
-      "id": 11379,
-      "slug": "cinestill-800t-tungsten-high-speed-color-negative-film-35mm-36-exposures",
-      "name": "CineStill 800T",
-      "fullName": "CineStill 800T Color Negative Film — 35mm, 36 Exposures",
-      "brand": "Cinestill",
-      "iso": "800",
-      "type": "Color Negative",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 1,
-      "price": 26.99,
-      "regularPrice": 26.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/cinestill-800t-tungsten-high-speed-color-negative-film-35mm-36-exposures/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2024/02/cinestill-800t-35mm-film.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2024/02/cinestill-800t-35mm-film-200x200.webp",
-        "alt": "CineStill 800T 35mm colour negative film — box front"
-      },
-      "summary": "CineStill 800T for 35mm cameras, rated ISO 800, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 800\n\nPack: single roll, 36 exposures\n\nProcess: C-41\n\nColour balance: Tungsten\n\nRemjet: removed\n\nOrigin: cinema-derived emulsion\n\nCan be rated: 200–2000\n\nPush processing: 3200",
-      "descriptionHtml": "<p>CineStill 800T is an ISO 800 tungsten-balanced colour negative film for 35mm cameras. This listing is a single 36-exposure roll. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Bright light sources bloom into the soft red halation this stock is known for. The cassette is DX-coded.</p>\n<p>CineStill 800T is a unique, high-speed color negative film designed for 35mm cameras, offering an ISO of 800. This film is tungsten-balanced, making it ideal for low-light and night photography, especially in environments dominated by tungsten lighting or where you want to capture the vibrant glow of neon lights. It’s well-suited for both professional and amateur photographers looking to achieve cinematic quality in their still photographs. The film can be processed in standard C-41 chemicals and is noted for its distinct halation effect, thanks to the removal of the rem-jet backing found in traditional motion picture film. With its ability to be rated between ISO 200 and 2000, CineStill 800T provides flexibility in various lighting conditions, retaining detail in both highlights and shadows.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 800</li>\n<li><strong>Pack:</strong> single roll, 36 exposures</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Tungsten</li>\n<li><strong>Remjet:</strong> removed</li>\n<li><strong>Origin:</strong> cinema-derived emulsion</li>\n<li><strong>Can be rated:</strong> 200–2000</li>\n<li><strong>Push processing:</strong> 3200</li>\n</ul>\n<p>Choose C-41 colour on the film developing order form. For orders outside Toronto, see how to mail your film.</p>"
     },
     {
       "id": 34912,
@@ -583,8 +556,8 @@
       "format": "35mm",
       "exposures": 36,
       "rolls": 1,
-      "price": 19.99,
-      "regularPrice": 19.99,
+      "price": 20.99,
+      "regularPrice": 20.99,
       "onSale": false,
       "currency": "CAD",
       "lowStock": null,
@@ -867,33 +840,6 @@
       },
       "summary": "Kodak UltraMax 400 for 35mm cameras, rated ISO 400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight\n\nPackaging: Eastman Kodak packaging",
       "descriptionHtml": "<p>Kodak UltraMax 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Eastman UltraMax 400 is a high-speed, daylight-balanced color negative film offering a wide exposure latitude for greater versatility as well as a fine grain structure with consistent and accurate colors. Optimized skin tone reproduction makes this film suitable for portraiture, while a vibrant overall color palette benefits general and outdoor photography. It has a nominal sensitivity of ISO 400/27° and is well-suited to both scanning and enlarging applications.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n<li><strong>Packaging:</strong> Eastman Kodak packaging</li>\n</ul>\n<p>If you spent part of the day indoors and the rest outside, the whole roll still goes through the same process. Choose C-41 Colour on the developing form.</p>"
-    },
-    {
-      "id": 6725,
-      "slug": "lomography-new-analogue-trio-mixed-film-pack-35mm",
-      "name": "Lomography Analogue Trio Mixed Film Pack",
-      "fullName": "Lomography Analogue Trio Mixed Film Pack 35mm Color Negative Film — 3 Rolls, 36 Exposures Each",
-      "brand": "Lomography",
-      "iso": "100, 200, 400",
-      "type": "Color Negative, Mixed Pack",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 3,
-      "price": 54.99,
-      "regularPrice": 54.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/lomography-new-analogue-trio-mixed-film-pack-35mm/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2023/12/lomo-analogue-trio-35mm.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2023/12/lomo-analogue-trio-35mm-200x200.webp",
-        "alt": "Lomography Analogue Trio Mixed Film Pack 35mm Color Negative Film — 3 Rolls, 36 Exposures Each"
-      },
-      "summary": "Lomography Analogue Trio Mixed Film Pack for 35mm cameras, rated ISO 100–400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative, Mixed Pack\n\nSpeed: ISO 100–400\n\nPack: 3 rolls, 36 exposures each\n\nProcess: C-41\n\nContains: LomoChrome Metropolis, LomoChrome Purple, LomoChrome Color ’92 Sun-kissed",
-      "descriptionHtml": "<p>Lomography Analogue Trio Mixed Film Pack is a 3-roll mixed pack for 35mm cameras, containing LomoChrome Metropolis and LomoChrome Purple and LomoChrome Color ’92 Sun-kissed. They are separate emulsions in one box, not one film with two looks. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>This pack contains three different films. Metropolis and Purple offer an ISO 100–400 exposure range, while Color ’92 Sun-kissed is rated ISO 400.</p>\n<p>Lomography NEW Analogue Trio Mixed Film Pack 35mm includes three unique 36-exposure rolls designed for creative film photography. This updated pack features LomoChrome Metropolis for muted tones and contrast, LomoChrome Purple for surreal purple color shifts, and LomoChrome Color ’92 Sun-kissed for warm, nostalgic tones and visible grain. Rate LomoChrome Metropolis and Purple between ISO 100–400; Color ’92 Sun-kissed is rated ISO 400. All three use standard C-41 processing. Packaged in collectible tin cans and including a Lomography keychain, this trio is perfect for photographers who want experimental colors and a distinctive analogue look.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative, Mixed Pack</li>\n<li><strong>Speed:</strong> ISO 100–400</li>\n<li><strong>Pack:</strong> 3 rolls, 36 exposures each</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Contains:</strong> LomoChrome Metropolis, LomoChrome Purple, LomoChrome Color ’92 Sun-kissed</li>\n</ul>\n<p>To compare the colour shifts, photograph the same scene in similar light with each film. Label the rolls as you finish them and choose C-41 developing for all three.</p>"
     },
     {
       "id": 6816,
