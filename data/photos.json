@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T18:55:53.517Z",
+ "generatedAt": "2026-12-27T22:56:38.340Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-23T17:56:33.608Z",
@@ -362,14 +362,6 @@
    "source": {
     "kind": "search",
     "query": "\"Foma Fomapan 100 Classic\""
-   },
-   "photos": []
-  },
-  "Foma Fomapan 200 Creative": {
-   "fetchedAt": "2026-12-26T08:55:07.099Z",
-   "source": {
-    "kind": "search",
-    "query": "\"Foma Fomapan 200 Creative\""
    },
    "photos": []
   },
