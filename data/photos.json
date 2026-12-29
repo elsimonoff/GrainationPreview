@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:47:13.774Z",
+ "generatedAt": "2026-12-29T04:41:26.948Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-23T17:56:33.608Z",
@@ -3100,7 +3100,7 @@
    ]
   },
   "Rollei RPX 100": {
-   "fetchedAt": "2026-12-17T22:53:00.253Z",
+   "fetchedAt": "2026-12-29T04:41:23.884Z",
    "source": {
     "kind": "search",
     "query": "\"Rollei RPX 100\""
@@ -3189,7 +3189,7 @@
    ]
   },
   "Rollei Superpan 200": {
-   "fetchedAt": "2026-12-18T21:22:13.337Z",
+   "fetchedAt": "2026-12-29T04:41:26.947Z",
    "source": {
     "kind": "search",
     "query": "\"Rollei Superpan 200\""
