@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:41:26.948Z",
+ "generatedAt": "2026-12-29T21:17:10.090Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-23T17:56:33.608Z",
@@ -365,14 +365,6 @@
    },
    "photos": []
   },
-  "Foma Ortho 400": {
-   "fetchedAt": "2026-12-26T15:44:50.551Z",
-   "source": {
-    "kind": "search",
-    "query": "\"Foma Ortho 400\""
-   },
-   "photos": []
-  },
   "FUJIFILM 200": {
    "fetchedAt": "2026-12-23T10:20:34.830Z",
    "source": {
@@ -615,38 +607,6 @@
     "query": "\"ILFORD HP5 Plus 400\""
    },
    "photos": []
-  },
-  "ILFORD Ortho Plus 80": {
-   "fetchedAt": "2026-12-25T20:37:34.743Z",
-   "source": {
-    "kind": "search",
-    "query": "\"ILFORD Ortho Plus 80\""
-   },
-   "photos": [
-    {
-     "site": "Wikimedia Commons",
-     "title": "Before the storm - Flickr - chris lovelock",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Before_the_storm_-_Flickr_-_chris_lovelock.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Before_the_storm_-_Flickr_-_chris_lovelock.jpg/960px-Before_the_storm_-_Flickr_-_chris_lovelock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 540,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Before_the_storm_-_Flickr_-_chris_lovelock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Pentax ME Super"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "2020-02-27"
-     ],
-     "device": "Pentax ME Super",
-     "date": "Taken on 2",
-     "author": "chris lovelock",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "description": "Pentax ME Super Ilford Ortho Plus 80"
-    }
-   ]
   },
   "ILFORD Pan F Plus 50": {
    "fetchedAt": "2026-12-23T10:21:01.676Z",
@@ -2613,36 +2573,6 @@
     "query": "\"Lomography Babylon Kino 13\""
    },
    "photos": []
-  },
-  "Lomography Color Negative 100": {
-   "fetchedAt": "2026-12-26T20:11:16.812Z",
-   "source": {
-    "kind": "search",
-    "query": "\"Lomography Color Negative 100\""
-   },
-   "photos": [
-    {
-     "site": "Wikimedia Commons",
-     "title": "AMERICAN MARINE SERVICES GROUP MEMBERS...35MM FILM (EXPLORE, 04-18-2026). - Flickr - Salty Lens (Jonny)",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:AMERICAN_MARINE_SERVICES_GROUP_MEMBERS...35MM_FILM_(EXPLORE,_04-18-2026)._-_Flickr_-_Salty_Lens_(Jonny).jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/AMERICAN_MARINE_SERVICES_GROUP_MEMBERS...35MM_FILM_%28EXPLORE%2C_04-18-2026%29._-_Flickr_-_Salty_Lens_%28Jonny%29.jpg/960px-AMERICAN_MARINE_SERVICES_GROUP_MEMBERS...35MM_FILM_%28EXPLORE%2C_04-18-2026%29._-_Flickr_-_Salty_Lens_%28Jonny%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 540,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/7/72/AMERICAN_MARINE_SERVICES_GROUP_MEMBERS...35MM_FILM_%28EXPLORE%2C_04-18-2026%29._-_Flickr_-_Salty_Lens_%28Jonny%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "2026-04-04"
-     ],
-     "device": null,
-     "date": "Taken on 4",
-     "author": "Salty Lens (Jonny)",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "description": "Honolulu Harbor, Oahu, Hawai’i A pair of tugboats docked in Honolulu Harbor. The American Champion was captured on a fresh roll of 35mm film. Nikon L35AW AD | Lomography Color Negative 100"
-    }
-   ]
   },
   "Lomography Color Negative 400": {
    "fetchedAt": "2026-12-26T15:45:01.087Z",

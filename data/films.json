@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T22:56:33.346Z",
+  "updatedAt": "2026-12-29T21:17:09.819Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 47,
+  "inStockCount": 44,
   "films": [
     {
       "id": 34908,
@@ -84,33 +84,6 @@
       },
       "summary": "Foma Fomapan 100 Classic for 35mm cameras, rated ISO 100, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 100\n\nExposures: 36 per roll\n\nProcess: B&W\n\nEdition: Retro Edition packaging",
       "descriptionHtml": "<p>Foma Fomapan 100 Classic is an ISO 100 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>Fomapan 100 Retro Edition from Foma is a panchromatic black and white negative film with a nominal sensitivity of ISO 100/21°. Its wide exposure latitude permits rating the film at +1 EV to -2EV with no change needed when processing in standard chemistry, making it suitable for working in a wide variety of lighting conditions. It has a fine grain structure, good resolving power, and high sharpness. To celebrate 100 years of photographic excellence, Foma presents this 36-exposure roll of 35mm film in Retro Edition packaging, paying homage to their colorful box designs from the early 1900’s.</p>\n<p>The retro design is on the packaging. For the film inside, set your meter to ISO 100 and select Black & White developing.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 100</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n<li><strong>Edition:</strong> Retro Edition packaging</li>\n</ul>"
-    },
-    {
-      "id": 35916,
-      "slug": "foma-ortho-400-black-and-white-film-35mm-roll-film-36-exposures-limited-edition-retro-packaging",
-      "name": "Foma Ortho 400",
-      "fullName": "Foma Ortho 400 Black and White Film — 35mm, 36 Exposures, Limited Edition Retro Packaging",
-      "brand": "Foma",
-      "iso": "400",
-      "type": "Black & White",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 1,
-      "price": 17.99,
-      "regularPrice": 17.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/foma-ortho-400-black-and-white-film-35mm-roll-film-36-exposures-limited-edition-retro-packaging/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2024/11/Foma-Ortho-400-Black-and-White-Film-35mm-36exp-scaled.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2024/11/Foma-Ortho-400-Black-and-White-Film-35mm-36exp-200x200.webp",
-        "alt": "Foma Ortho 400 35mm black & white film — box front"
-      },
-      "summary": "Foma Ortho 400 for 35mm cameras, rated ISO 400, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nProcess: B&W\n\nEdition: Limited Edition retro packaging",
-      "descriptionHtml": "<p>Foma Ortho 400 is an ISO 400 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>It is orthochromatic — blind to red light, so reds render dark. Safelight handling must be brief and indirect, using illumination at 585 nm or longer; never use green or dark olive-green safelights.</p>\n<p>Try framing a red door against pale brick. The door will look darker than you might expect, even if the two surfaces look equally bright to your eye. That separation can make architectural details stand out. In a portrait, consider how the same effect will change lips and skin tones. For processing, choose Black & White.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n<li><strong>Edition:</strong> Limited Edition retro packaging</li>\n</ul>"
     },
     {
       "id": 14423,
@@ -273,33 +246,6 @@
       },
       "summary": "One 36-exposure roll of ISO 400 black and white negative film. Fine grain, medium contrast, wide exposure latitude and a DX-coded 35mm cassette.",
       "descriptionHtml": "<h4>Versatile ISO 400 black and white film</h4>\n<p>Ilford HP5 Plus is a panchromatic black and white negative film with medium contrast, fine grain and wide exposure latitude. It suits documentary work, portraits, travel and available-light photography.</p>\n<p>This is one 36-exposure roll of 35mm film in a DX-coded cassette. HP5 Plus can be push-processed up to EI 3200 with the appropriate development adjustment.</p>\n<h4>Specifications</h4>\n<ul>\n<li>35mm / 135 format</li>\n<li>ISO 400</li>\n<li>One roll, 36 exposures</li>\n<li>DX-coded cassette</li>\n<li>Standard black and white processing</li>\n</ul>\n<p>Use traditional black and white film chemistry. Developing and scanning are sold separately.</p>\n<p>Select B&W on the film developing order form. Check the collection schedule before leaving film at a partner location.</p>"
-    },
-    {
-      "id": 10106,
-      "slug": "ilford-ortho-plus-35mm-black-white-film",
-      "name": "ILFORD Ortho Plus 80",
-      "fullName": "ILFORD Ortho Plus 80 Black and White Film — 35mm",
-      "brand": "Ilford",
-      "iso": "80",
-      "type": "Black & White",
-      "process": null,
-      "format": "35mm",
-      "exposures": null,
-      "rolls": 1,
-      "price": 18.99,
-      "regularPrice": 18.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/ilford-ortho-plus-35mm-black-white-film/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2024/01/ilford-ortho-plus-80-35mm.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2024/01/ilford-ortho-plus-80-35mm-200x200.webp",
-        "alt": "ILFORD Ortho Plus 80 35mm Black & White Film"
-      },
-      "summary": "ILFORD Ortho Plus 80 for 35mm cameras, rated ISO 80 (daylight), developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 80 (daylight)\n\nPack: single roll\n\nProcess: B&W\n\nUnder tungsten light: 40",
-      "descriptionHtml": "<p>ILFORD Ortho Plus 80 is an ISO 80 (daylight) black & white film for 35mm cameras. This listing is a single roll. It is developed in normal black & white chemistry.</p>\n<p>It is orthochromatic — blind to red light, so reds render dark and you can handle it under a red safelight.</p>\n<p>Ilford ORTHO PLUS 35mm is an exceptional black and white film known for its fine grain and sharpness. With an ISO of 80 in daylight conditions, it’s ideal for technical and half-tone applications. The film features a wide tonal range for accurate reproduction work and can be processed in standard black & white chemistry. It’s also compatible with red safelight handling. This film is perfect for those seeking a high-resolution, orthochromatic option for detailed photography.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 80 (daylight)</li>\n<li><strong>Pack:</strong> single roll</li>\n<li><strong>Process:</strong> B&W</li>\n<li><strong>Under tungsten light:</strong> 40</li>\n</ul>\n<p>Choose black and white processing when you order film developing. You can also mail your film to our Toronto lab.</p>"
     },
     {
       "id": 12556,
@@ -840,33 +786,6 @@
       },
       "summary": "Lomography Babylon Kino 13 for 35mm cameras, rated ISO 13, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 13\n\nProcess: B&W\n\nOrigin: cinema-derived emulsion",
       "descriptionHtml": "<p>Lomography Babylon Kino 13 is an ISO 13 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>It is a cine emulsion respooled for still cameras. At this speed you are shooting on a tripod, in bright light, or both.</p>\n<p>Immerse yourself in the art of black and white photography with Babylon Kino B&W 35mm ISO 13 film. This intricate cine film is designed to capture life’s most emotive moments with delicate detail. Get lost in a world of soft, alluring grey tones as you explore the super-low light sensitivity of ISO 13. The panchromatic emulsion ensures very fine grain, allowing you to create images with intricate details. With a wide exposure latitude and a sophisticated tonal spectrum, this film is perfect for shooting soft portraits, detailed scenes, and candid close-ups. Perfect for those who seek to capture the beauty of emotion in every shot.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 13</li>\n<li><strong>Process:</strong> B&W</li>\n<li><strong>Origin:</strong> cinema-derived emulsion</li>\n</ul>\n<p>Choose black and white processing when you order film developing. You can also mail your film to our Toronto lab.</p>"
-    },
-    {
-      "id": 6830,
-      "slug": "lomography-color-negative-35-mm-iso-100-pack-of-3",
-      "name": "Lomography Color Negative 100",
-      "fullName": "Lomography Color Negative 100 Film — 35mm, 36 Exposures, 3 Pack",
-      "brand": "Lomography",
-      "iso": "100",
-      "type": "Color Negative",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 3,
-      "price": 51.99,
-      "regularPrice": 51.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/lomography-color-negative-35-mm-iso-100-pack-of-3/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2023/12/IMG_0115.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2023/12/IMG_0115-200x200.webp",
-        "alt": "Lomography Color Negative 100 35mm film box with a red top and 3-roll marking"
-      },
-      "summary": "Lomography Color Negative 100 for 35mm cameras, rated ISO 100, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 100\n\nPack: 3 rolls, 36 exposures each\n\nProcess: C-41\n\nDX code: yes",
-      "descriptionHtml": "<p>Lomography Color Negative 100 is an ISO 100 colour negative film for 35mm cameras. This listing is a pack of 3 rolls, 36 exposures each. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Experience the brilliance of Lomography Color Negative 35mm ISO 100 film, a pack of 3 delivering dazzling colors and stunning sharpness. With low light sensitivity at ISO 100, Lomo Color Negative offers knockout hues and extra-fine grain, making it ideal for sun-soaked snapshots bursting with intense detail. Choose ISO 100 for the smoothest color negatives, capturing every moment with the utmost clarity and vibrancy.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 100</li>\n<li><strong>Pack:</strong> 3 rolls, 36 exposures each</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>DX code:</strong> yes</li>\n</ul>\n<p>The DX code lets a compatible camera read the film speed. On a manual camera, set ISO 100. Choose 35mm and C-41 Colour when you send the rolls for developing.</p>"
     },
     {
       "id": 6833,
