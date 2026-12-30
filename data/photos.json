@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:45:05.568Z",
+ "generatedAt": "2026-12-30T23:43:20.356Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-23T17:56:33.608Z",
@@ -648,57 +648,6 @@
    },
    "photos": []
   },
-  "ILFORD XP2 Super 400": {
-   "fetchedAt": "2026-12-23T23:10:32.708Z",
-   "source": {
-    "kind": "search",
-    "query": "\"ILFORD XP2 Super 400\""
-   },
-   "photos": [
-    {
-     "site": "Wikimedia Commons",
-     "title": "Long way to the top - Flickr - mugley",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Long_way_to_the_top_-_Flickr_-_mugley.jpg",
-     "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Long_way_to_the_top_-_Flickr_-_mugley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "width": 800,
-     "height": 1203,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Long_way_to_the_top_-_Flickr_-_mugley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "2007-07-18"
-     ],
-     "device": "NORITSU KOKI QSS-32_33",
-     "date": "Taken on 1",
-     "author": "Jes from Melbourne, Australia",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "description": "long way to the top"
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "Lsps070916a (keystone cops) - Flickr - mugley",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lsps070916a_(keystone_cops)_-_Flickr_-_mugley.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lsps070916a_%28keystone_cops%29_-_Flickr_-_mugley.jpg/960px-Lsps070916a_%28keystone_cops%29_-_Flickr_-_mugley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 536,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Lsps070916a_%28keystone_cops%29_-_Flickr_-_mugley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "2007-09-16"
-     ],
-     "device": "FUJI PHOTO FILM CO., LTD. SP-3000",
-     "date": "Taken on 1",
-     "author": "Jes from Melbourne, Australia",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "description": "lsps070916a (keystone cops)"
-    }
-   ]
-  },
   "Kentmere Pan 100": {
    "fetchedAt": "2026-12-30T17:45:04.107Z",
    "source": {
@@ -828,7 +777,7 @@
    "photos": []
   },
   "Kodak Eastman UltraMax 400": {
-   "fetchedAt": "2026-12-23T23:10:36.994Z",
+   "fetchedAt": "2026-12-30T23:43:18.707Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak UltraMax 400 film"
