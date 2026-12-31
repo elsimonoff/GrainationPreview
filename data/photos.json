@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:24:42.858Z",
+ "generatedAt": "2026-12-31T21:56:03.794Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-31T15:24:38.434Z",
@@ -600,14 +600,6 @@
     }
    ]
   },
-  "ILFORD HP5 Plus 400": {
-   "fetchedAt": "2026-12-30T17:44:27.191Z",
-   "source": {
-    "kind": "search",
-    "query": "\"ILFORD HP5 Plus 400\""
-   },
-   "photos": []
-  },
   "ILFORD Pan F Plus 50": {
    "fetchedAt": "2026-12-30T17:45:01.041Z",
    "source": {
@@ -1030,7 +1022,7 @@
    "photos": []
   },
   "Kodak Ektar 100": {
-   "fetchedAt": "2026-12-24T18:53:33.721Z",
+   "fetchedAt": "2026-12-31T21:55:08.732Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak Ektar 100 film"
@@ -1312,7 +1304,7 @@
    ]
   },
   "Kodak Gold 200": {
-   "fetchedAt": "2026-12-24T18:53:36.794Z",
+   "fetchedAt": "2026-12-31T21:55:11.727Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak Gold 200 film"
@@ -1596,7 +1588,7 @@
    "photos": []
   },
   "Kodak Kodacolor 200": {
-   "fetchedAt": "2026-12-24T18:53:39.654Z",
+   "fetchedAt": "2026-12-31T21:55:14.709Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodacolor 200"
@@ -1754,7 +1746,7 @@
    ]
   },
   "Kodak Professional T-Max 100": {
-   "fetchedAt": "2026-12-24T18:54:01.811Z",
+   "fetchedAt": "2026-12-31T21:55:17.717Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak T-MAX 100 films"
@@ -2037,7 +2029,7 @@
    ]
   },
   "Kodak Professional Tri-X 400": {
-   "fetchedAt": "2026-12-24T18:54:04.829Z",
+   "fetchedAt": "2026-12-31T21:56:00.809Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak TRI-X film"
@@ -2325,7 +2317,7 @@
    ]
   },
   "Kodak UltraMax 400": {
-   "fetchedAt": "2026-12-24T18:54:07.839Z",
+   "fetchedAt": "2026-12-31T21:56:03.794Z",
    "source": {
     "kind": "category",
     "title": "Category:Photographs taken on Kodak UltraMax 400 film"
@@ -2722,291 +2714,6 @@
     "query": "\"Rollei Paul & Reinhold 640\""
    },
    "photos": []
-  },
-  "Rollei Retro 80S": {
-   "fetchedAt": "2026-12-27T13:42:02.488Z",
-   "source": {
-    "kind": "search",
-    "query": "\"Rollei Retro 80S\""
-   },
-   "photos": [
-    {
-     "site": "Wikimedia Commons",
-     "title": "1 Hafencity Universitaet 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:1_Hafencity_Universitaet_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/1_Hafencity_Universitaet_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-1_Hafencity_Universitaet_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/9/97/1_Hafencity_Universitaet_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "HafenCity Universität in Hamburg (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "1 Fischmarkt 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:1_Fischmarkt_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/1_Fischmarkt_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-1_Fischmarkt_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/2/2f/1_Fischmarkt_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "Remains of the Altonaer Fischmarkt being cleared away (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "3 S-Bhf Dammtor 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:3_S-Bhf_Dammtor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/3_S-Bhf_Dammtor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-3_S-Bhf_Dammtor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 534,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/6/62/3_S-Bhf_Dammtor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "Hamburg Dammtor railway station (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "2 Herbertstrasse St Pauli 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/a/a3/2_Herbertstrasse_St_Pauli_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "Herbertstrasse in St. Pauli seen from Davidstrasse (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "Bordei 090618 M3 Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Bordei_090618_M3_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bordei_090618_M3_Rollei_Retro_80S.jpg/960px-Bordei_090618_M3_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 1200,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bordei_090618_M3_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica M3"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-06-09",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "Restaurant and oratory in Bordei (scan from negative, Rollei Retro 80S, Leica M3, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "2 Fischmarkt 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:2_Fischmarkt_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/2_Fischmarkt_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-2_Fischmarkt_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2_Fischmarkt_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "Remains of the Altonaer Fischmarkt being cleared away (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "Palagnedra 090618 M3 Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:Palagnedra_090618_M3_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Palagnedra_090618_M3_Rollei_Retro_80S.jpg/960px-Palagnedra_090618_M3_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/6/62/Palagnedra_090618_M3_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica M3"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-06-09",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "View of Palagnedra (scan from negative, Rollei Retro 80S, Leica M3, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "4 Bernhard-Nocht-Strasse 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:4_Bernhard-Nocht-Strasse_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/4_Bernhard-Nocht-Strasse_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-4_Bernhard-Nocht-Strasse_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/3/39/4_Bernhard-Nocht-Strasse_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "View of Bernhard-Nocht-Strasse (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "2 Berliner Tor 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:2_Berliner_Tor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2_Berliner_Tor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-2_Berliner_Tor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/e/ec/2_Berliner_Tor_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "Hamburg Berliner Tor railway station (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "MS AIDAperla Hamburg 250818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:MS_AIDAperla_Hamburg_250818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/MS_AIDAperla_Hamburg_250818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-MS_AIDAperla_Hamburg_250818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/7/7a/MS_AIDAperla_Hamburg_250818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-25",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "MS \"AIDAperla\" steaming on the Elbe (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "1 Hafencity 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:1_Hafencity_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/1_Hafencity_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-1_Hafencity_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 533,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/6/60/1_Hafencity_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "The HafenCity seen from the HafenCity viewpoint (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    },
-    {
-     "site": "Wikimedia Commons",
-     "title": "3 Landungsbrücken 260818 IIIc Summitar 5cm Rollei Retro 80S",
-     "pageUrl": "https://commons.wikimedia.org/wiki/File:3_Landungsbr%C3%BCcken_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/3_Landungsbr%C3%BCcken_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg/960px-3_Landungsbr%C3%BCcken_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 800,
-     "height": 534,
-     "full": "https://upload.wikimedia.org/wikipedia/commons/e/ea/3_Landungsbr%C3%BCcken_260818_IIIc_Summitar_5cm_Rollei_Retro_80S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "cameras": [
-      "Leica III"
-     ],
-     "lenses": [],
-     "format": null,
-     "films": [
-      "Rollei films"
-     ],
-     "device": "Canon CanoScan 5600F",
-     "date": "2018-08-26",
-     "author": "NAC",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "description": "View from Landungsbrücken ferry station (scan from negative, Rollei Retro 80S, Leica IIIc, Summitar 5cm f/2)."
-    }
-   ]
   },
   "Rollei RPX 100": {
    "fetchedAt": "2026-12-29T04:41:23.884Z",

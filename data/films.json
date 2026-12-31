@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T15:24:36.358Z",
+  "updatedAt": "2026-12-31T21:55:05.291Z",
   "source": "https://graination.ca/product-category/film/35mm-film/",
   "totalIn35mmCategory": 109,
-  "inStockCount": 44,
+  "inStockCount": 41,
   "films": [
     {
       "id": 34908,
@@ -219,33 +219,6 @@
       },
       "summary": "ILFORD FP4 Plus 125 for 35mm cameras, rated ISO 125, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 125\n\nPack: single roll, 36 exposures\n\nProcess: B&W",
       "descriptionHtml": "<p>ILFORD FP4 Plus 125 is an ISO 125 black & white film for 35mm cameras. This listing is a single 36-exposure roll. It is developed in normal black & white chemistry.</p>\n<p>Grain is fine and detail holds up well when the negative is scanned or enlarged.</p>\n<p>Ilford FP4 PLUS is a versatile, medium-speed black and white film offering exceptional sharpness and fine grain quality. It boasts an ISO 125 rating and an impressive exposure latitude, allowing it to be push or pull-processed with ease. This film is perfect for capturing detailed subjects in various lighting conditions, making it ideal for portraits, fashion, street, landscape, and architectural photography. Its robust exposure tolerance and compatibility with a wide range of developers make FP4 PLUS a top choice for photographers who appreciate the classic black and white aesthetic.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 125</li>\n<li><strong>Pack:</strong> single roll, 36 exposures</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>\n<p>If you plan to enlarge a negative, start with ISO 125 and meter for the detail you want to keep. For normal black and white processing, leave push and pull at the default setting.</p>"
-    },
-    {
-      "id": 4629,
-      "slug": "ilford-hp5-plus-black-and-white-negative-film-35mm-roll-film-36-exposures",
-      "name": "ILFORD HP5 Plus 400",
-      "fullName": "ILFORD HP5 Plus 400 Black and White Film — 35mm, 36 Exposures",
-      "brand": "Ilford",
-      "iso": "400",
-      "type": "Black & White",
-      "process": "B&W",
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 1,
-      "price": 15.99,
-      "regularPrice": 15.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/ilford-hp5-plus-black-and-white-negative-film-35mm-roll-film-36-exposures/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2026/10/ilford-hp5-plus-400-35mm-black-white-film-36-exposures.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2026/10/ilford-hp5-plus-400-35mm-black-white-film-36-exposures-200x200.webp",
-        "alt": "Ilford HP5 Plus 400 black and white 35mm film box, one roll with 36 exposures"
-      },
-      "summary": "One 36-exposure roll of ISO 400 black and white negative film. Fine grain, medium contrast, wide exposure latitude and a DX-coded 35mm cassette.",
-      "descriptionHtml": "<h4>Versatile ISO 400 black and white film</h4>\n<p>Ilford HP5 Plus is a panchromatic black and white negative film with medium contrast, fine grain and wide exposure latitude. It suits documentary work, portraits, travel and available-light photography.</p>\n<p>This is one 36-exposure roll of 35mm film in a DX-coded cassette. HP5 Plus can be push-processed up to EI 3200 with the appropriate development adjustment.</p>\n<h4>Specifications</h4>\n<ul>\n<li>35mm / 135 format</li>\n<li>ISO 400</li>\n<li>One roll, 36 exposures</li>\n<li>DX-coded cassette</li>\n<li>Standard black and white processing</li>\n</ul>\n<p>Use traditional black and white film chemistry. Developing and scanning are sold separately.</p>\n<p>Select B&W on the film developing order form. Check the collection schedule before leaving film at a partner location.</p>"
     },
     {
       "id": 12556,
@@ -734,33 +707,6 @@
       "descriptionHtml": "<p>Kodak UltraMax 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. This listing is a pack of 3 rolls, 24 exposures each. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak UltraMax 400 is a versatile ISO 400 35mm color negative film featuring vivid colors, fine grain, sharp detail, and reliable performance across a wide range of shooting conditions. Includes 3 rolls with 24 exposures each.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Pack:</strong> 3 rolls, 24 exposures each</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n<li><strong>Sold as:</strong> the complete sealed manufacturer pack — it is not split</li>\n</ul>\n<p>When you’re ready to order C-41 developing, count the rolls you’re sending in. You can bring them to the lab or use a local drop-off point.</p>"
     },
     {
-      "id": 12087,
-      "slug": "kodak-ultramax-400-color-negative-film-35mm-roll-film-36-exposures",
-      "name": "Kodak UltraMax 400",
-      "fullName": "Kodak UltraMax 400 Color Negative Film — 35mm, 36 Exposures",
-      "brand": "Kodak",
-      "iso": "400",
-      "type": "Color Negative",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 1,
-      "price": 16.99,
-      "regularPrice": 16.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/kodak-ultramax-400-color-negative-film-35mm-roll-film-36-exposures/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2026/09/kodak-ultramax-400-35mm-36-exposures.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2026/09/kodak-ultramax-400-35mm-36-exposures-200x200.webp",
-        "alt": "Kodak UltraMax 400 35mm Color Negative Film — 36 Exposures box front"
-      },
-      "summary": "Kodak UltraMax 400 for 35mm cameras, rated ISO 400, developed in C-41.\n\nFormat: 35mm\n\nFilm type: Color Negative\n\nSpeed: ISO 400\n\nExposures: 36 per roll\n\nPack: Single roll\n\nProcess: C-41\n\nColour balance: Daylight\n\nPackaging: Eastman Kodak packaging",
-      "descriptionHtml": "<p>Kodak UltraMax 400 is an ISO 400 daylight-balanced colour negative film for 35mm cameras. It is developed in standard C-41 colour chemistry, which is what most labs — including ours — run every day.</p>\n<p>Kodak Eastman UltraMax 400 is a high-speed, daylight-balanced color negative film offering a wide exposure latitude for greater versatility as well as a fine grain structure with consistent and accurate colors. Optimized skin tone reproduction makes this film suitable for portraiture, while a vibrant overall color palette benefits general and outdoor photography. It has a nominal sensitivity of ISO 400/27° and is well-suited to both scanning and enlarging applications.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Color Negative</li>\n<li><strong>Speed:</strong> ISO 400</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> C-41</li>\n<li><strong>Colour balance:</strong> Daylight</li>\n<li><strong>Packaging:</strong> Eastman Kodak packaging</li>\n</ul>\n<p>If you spent part of the day indoors and the rest outside, the whole roll still goes through the same process. Choose C-41 Colour on the developing form.</p>"
-    },
-    {
       "id": 6816,
       "slug": "babylon-kino-bw-35-mm-iso-13",
       "name": "Lomography Babylon Kino 13",
@@ -1056,33 +1002,6 @@
       },
       "summary": "Rollei Paul & Reinhold 640 for 35mm cameras, rated ISO 640, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 640\n\nPack: 2 rolls, 36 exposures each\n\nProcess: B&W\n\nEdition: Special Edition\n\nExposure latitude: EI 320–1600",
       "descriptionHtml": "<p>Rollei Paul & Reinhold 640 is an ISO 640 black & white film for 35mm cameras. This listing is a pack of 2 rolls, 36 exposures each. It is developed in normal black & white chemistry.</p>\n<p>The Rollei Paul & Reinhold 640 Film is a special edition release, designed for photographers who seek high-quality, professional results. Each roll gives you 36 exposures in black and white. Ideal for both indoor and outdoor shooting, this ISO 640 film performs excellently in various lighting conditions. With its special edition packaging, the Rollei Paul & Reinhold 640 Film is not only a functional choice for photography but also a collector’s item for enthusiasts of classic film.</p>\n<p>The EI range describes how you can set your meter. The film is rated ISO 640. If you expose the rolls differently, label each one with its meter setting before you order black and white processing.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 640</li>\n<li><strong>Pack:</strong> 2 rolls, 36 exposures each</li>\n<li><strong>Process:</strong> B&W</li>\n<li><strong>Edition:</strong> Special Edition</li>\n<li><strong>Exposure latitude:</strong> EI 320–1600</li>\n</ul>"
-    },
-    {
-      "id": 36003,
-      "slug": "rollei-retro-80s-black-and-white-film-35mm-36-exposures",
-      "name": "Rollei Retro 80S",
-      "fullName": "Rollei Retro 80S Black and White Film — 35mm, 36 Exposures",
-      "brand": "Rollei",
-      "iso": "80",
-      "type": "Black & White",
-      "process": null,
-      "format": "35mm",
-      "exposures": 36,
-      "rolls": 1,
-      "price": 16.99,
-      "regularPrice": 16.99,
-      "onSale": false,
-      "currency": "CAD",
-      "lowStock": null,
-      "stockText": "In stock",
-      "url": "https://graination.ca/product/rollei-retro-80s-black-and-white-film-35mm-36-exposures/",
-      "image": {
-        "src": "https://graination.ca/wp-content/uploads/2024/11/rollei-retro-80s-35mm.webp",
-        "thumb": "https://graination.ca/wp-content/uploads/2024/11/rollei-retro-80s-35mm-200x200.webp",
-        "alt": "Rollei Retro 80S 35mm Black & White Film — 36 Exposures"
-      },
-      "summary": "Rollei Retro 80S for 35mm cameras, rated ISO 80, developed in B&W.\n\nFormat: 35mm\n\nFilm type: Black & White\n\nSpeed: ISO 80\n\nExposures: 36 per roll\n\nProcess: B&W",
-      "descriptionHtml": "<p>Rollei Retro 80S is an ISO 80 black & white film for 35mm cameras. It is developed in normal black & white chemistry.</p>\n<p>Its extended red sensitivity gives darker skies and lighter foliage than a normal panchromatic film, and goes further with a red filter. Grain is fine and detail holds up well when the negative is scanned or enlarged.</p>\n<p>The Rollei Retro 80S Black and White Negative Film in 35mm format with 36 exposures is a medium-speed ISO 80 film known for its exceptional sharpness, fine grain, and rich contrast. Designed for professional and enthusiast photographers alike, this film delivers ultra-crisp detail with deep blacks and bright highlights, making it perfect for high-resolution work like portraits, landscapes, and architectural photography. Rollei Retro 80S is based on Agfa-Gevaert’s Aviphot aerial surveillance film, which gives it superior infrared sensitivity, allowing for increased contrast and edge definition. This feature is particularly effective when combined with infrared filters, offering creative control for photographers looking to explore unique black-and-white aesthetics. With its high contrast and wide tonal range, this film is also well-suited for use in studio settings, outdoor shoots, and fine art projects. Developed using standard black-and-white chemistry, Rollei Retro 80S is easy to process and yields consistently reliable results. For those looking to achieve sharp, high-contrast monochrome images with retro vibes, this film is the perfect choice.</p>\n<h4>Specifications</h4>\n<ul>\n<li><strong>Format:</strong> 35mm</li>\n<li><strong>Film type:</strong> Black & White</li>\n<li><strong>Speed:</strong> ISO 80</li>\n<li><strong>Exposures:</strong> 36 per roll</li>\n<li><strong>Process:</strong> B&W</li>\n</ul>\n<p>Try photographing the same patch of foliage against the sky with and without a red filter. The change in contrast is easiest to see when you keep the framing fixed. Choose black and white developing for this film.</p>"
     },
     {
       "id": 35995,
