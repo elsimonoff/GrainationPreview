@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:07:10.951Z",
+ "generatedAt": "2027-01-02T01:15:22.931Z",
  "films": {
   "AgfaPhoto APX 100": {
    "fetchedAt": "2026-12-31T15:24:38.434Z",
@@ -374,7 +374,7 @@
    "photos": []
   },
   "FUJIFILM 400": {
-   "fetchedAt": "2026-12-23T10:20:37.352Z",
+   "fetchedAt": "2027-01-02T01:15:17.062Z",
    "source": {
     "kind": "search",
     "query": "\"FUJIFILM 400\""
@@ -633,7 +633,7 @@
    ]
   },
   "ILFORD SFX 200": {
-   "fetchedAt": "2026-12-25T20:37:37.869Z",
+   "fetchedAt": "2027-01-02T01:15:20.044Z",
    "source": {
     "kind": "search",
     "query": "\"ILFORD SFX 200\""
